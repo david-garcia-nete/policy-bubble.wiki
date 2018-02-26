@@ -51,6 +51,13 @@ On the other hand.  If smart people know I am using braintree they will know I a
 
 Well think I should continue with paypal.  I mean think about it.  I am using gmail for the email.  I am using ec2 for the database and file storage.  I don't have ssl.  I think it's fitting I use paypal.  I don't even have a search bar.  Once the business get's tested and running I can upgrade everything and switch to Braintree.  I can't even believe I messed with them.  Well at least I learned something.  
 
+Well now I am thinking about the return URL.  Where should I return to?  Well when I finish posting I see the admin page and I see the post.  I need to think about where I am starting.  Right now anyone can go to the membership page but if they are not logged in I don't think they should see that page.  I should hide that button and page for logged in users only.  When a logged in user goes to the page the their membership row should be highlighted in yellow.  The membership page should say My Membership: Free.  When they are redirected back to the page it should say My Membership: Bronze or whatever they choose.  Pretty simple.  Also when the user posts if they have reached their limit it should take them to the membership page saying that they need to upgrade.  The membership page should say how many posts the user had made this month.  Something like Posts this Month: 2 of 3.  So when they post, if they run out it should take them to the membership page and say something like this somewhere.
+
+My Membership: Bronze
+My Posts this Month: 2 of 10
+
+It can say this at the top.  So the redirect page will be the membership page.  
+
 
 
  
