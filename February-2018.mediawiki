@@ -43,3 +43,9 @@ This is a reminder that I will need to think about development on my laptop with
 
 I am thinking of using braintree because the useres will not have to make a paypal account.  It's ok that I already installed the paypal package.   I am not going to uninstall it yet.  I can easily uninstall it later.  Also it's not a big deal.  I am excited to start using Braintree.
 
+Ok.  I applied to Braintree and now I need to wait for them to approve it.  I am a little upset because I thought I could just start working with it.  I am questioning whether I should use it or not.  I didn't know there was so much red tape.  I can use paypal right now.  What if they don't approve me.  I would be wasting my time practicing with the braintree code.  Also I gave them the link to policy bubble.  I suppose that is ok.  I need to publicize it eventually. 
+
+So what should I do now?  Should I work with the Braintree code?  Is it worth the 2.5%?  Is it worth the hassle? I think anything that gives the user a better experience is better.
+
+ 
+
