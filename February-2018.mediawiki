@@ -49,5 +49,9 @@ So what should I do now?  Should I work with the Braintree code?  Is it worth th
 
 On the other hand.  If smart people know I am using braintree they will know I am paying a middle man.  Paypall is completely free and user may like there is no middle man.  I am really feeling the effects of the middle man with Braintree.  I think I am going to cut them out.  I think I should sleep on this major decision.  I am going to get ready for bed.    
 
+Well think I should continue with paypal.  I mean think about it.  I am using gmail for the email.  I am using ec2 for the database and file storage.  I don't have ssl.  I think it's fitting I use paypal.  I don't even have a search bar.  Once the business get's tested and running I can upgrade everything and switch to Braintree.  I can't even believe I messed with them.  Well at least I learned something.  
+
+
+
  
 
