@@ -39,5 +39,7 @@ david-garcia-nete committed 2 days ago
 
 It looks pretty messed up.  I should create a branch all both servers just incase I bork master somehow.  Alright, now what should I do?  Well it just git push and then git install.  It looks like everything is ok.  The paypal php sdk is installed on the server though composer.  Now let me just see if I can get everything on my laptop back to normal.  Yep.  Everything looks good.  I did composer update and I want to say that all the packages are installed and up to date on both servers.  Also they are synced with git so I am going to continue with the tutorial.  Thank you God. :) 👍 
 
-This is a reminder that I will need to think about development on my laptop without the ability to connect to paypal.  I will need to check the development environment.  Well I am not there yet.  I should not worry.  
+This is a reminder that I will need to think about development on my laptop without the ability to connect to paypal.  I will need to check the development environment.  Well I am not there yet.  I should not worry. 
+
+I am thinking of using braintree because the useres will not have to make a paypal account.  It's ok that I already installed the paypal package.   I am not going to uninstall it yet.  I can easily uninstall it later.  Also it's not a big deal.  I am excited to start using Braintree.
 
