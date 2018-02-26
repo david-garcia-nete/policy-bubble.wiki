@@ -47,5 +47,7 @@ Ok.  I applied to Braintree and now I need to wait for them to approve it.  I am
 
 So what should I do now?  Should I work with the Braintree code?  Is it worth the 2.5%?  Is it worth the hassle? I think anything that gives the user a better experience is better.
 
+On the other hand.  If smart people know I am using braintree they will know I am paying a middle man.  Paypall is completely free and user may like there is no middle man.  I am really feeling the effects of the middle man with Braintree.  I think I am going to cut them out.  I think I should sleep on this major decision.  I am going to get ready for bed.    
+
  
 
