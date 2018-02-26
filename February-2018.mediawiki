@@ -58,6 +58,10 @@ My Posts this Month: 2 of 10
 
 It can say this at the top.  So the redirect page will be the membership page.  
 
+I need to add a membership field to the user table.  Done.  I also added the paypal transactions table.  Now I need to display the user's membership status on the member page.  While I'm at it I might want to post how many articles the user has posted this month.  
+
+
+
 
 
  
