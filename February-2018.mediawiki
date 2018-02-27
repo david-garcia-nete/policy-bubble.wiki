@@ -60,6 +60,33 @@ It can say this at the top.  So the redirect page will be the membership page.
 
 I need to add a membership field to the user table.  Done.  I also added the paypal transactions table.  Now I need to display the user's membership status on the member page.  While I'm at it I might want to post how many articles the user has posted this month.  
 
+I am having a hard time editing the files remotely.  Perhaps I should say chown ubuntu to all the source files.  
+
+An error occurred
+An error occurred during execution; please try again later.
+Additional information:
+Zend\ServiceManager\Exception\ServiceNotFoundException
+File:
+/var/www/html/vendor/zendframework/zend-servicemanager/src/ServiceManager.php:687
+Message:
+Unable to resolve service "Application\Service\MembershipManager" to a factory; are you certain you provided it during configuration?
+Stack trace:
+#0 /var/www/html/vendor/zendframework/zend-servicemanager/src/ServiceManager.php(763): Zend\ServiceManager\ServiceManager->getFactory('Application\\Ser...')
+#1 /var/www/html/vendor/zendframework/zend-servicemanager/src/ServiceManager.php(200): Zend\ServiceManager\ServiceManager->doCreate('Application\\Ser...')
+#2 /var/www/html/module/Application/src/Controller/Factory/IndexControllerFactory.php(18): Zend\ServiceManager\ServiceManager->get('Application\\Ser...')
+#3 /var/www/html/vendor/zendframework/zend-servicemanager/src/ServiceManager.php(764): Application\Controller\Factory\IndexControllerFactory->__invoke(Object(Zend\ServiceManager\ServiceManager), 'Application\\Con...', NULL)
+#4 /var/www/html/vendor/zendframework/zend-servicemanager/src/ServiceManager.php(200): Zend\ServiceManager\ServiceManager->doCreate('Application\\Con...')
+#5 /var/www/html/vendor/zendframework/zend-servicemanager/src/AbstractPluginManager.php(141): Zend\ServiceManager\ServiceManager->get('Application\\Con...')
+#6 /var/www/html/vendor/zendframework/zend-mvc/src/DispatchListener.php(102): Zend\ServiceManager\AbstractPluginManager->get('Application\\Con...')
+#7 /var/www/html/vendor/zendframework/zend-eventmanager/src/EventManager.php(322): Zend\Mvc\DispatchListener->onDispatch(Object(Zend\Mvc\MvcEvent))
+#8 /var/www/html/vendor/zendframework/zend-eventmanager/src/EventManager.php(179): Zend\EventManager\EventManager->triggerListeners(Object(Zend\Mvc\MvcEvent), Object(Closure))
+#9 /var/www/html/vendor/zendframework/zend-mvc/src/Application.php(332): Zend\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Zend\Mvc\MvcEvent))
+#10 /var/www/html/public/index.php(40): Zend\Mvc\Application->run()
+#11 {main}
+
+I am getting this error.  I don't know why the Index Controller Factory Can't get the membership manager.  Seriously what is going on here?  I have spent about 20 minutes or more looking at the code.  Well I put the app in dev mode using composer and now it is working.  I guess it got scared that I was going to look at the compiled config file and decided to work.  What happens if I turn off dev mode?  I get the same error.  Perhaps I don't have the right setting for production.  It was the config cache.  So I can leave it in production mode but with the config cache disabled.  
+
+
 
 
 
