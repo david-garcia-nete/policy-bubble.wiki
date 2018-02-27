@@ -90,6 +90,28 @@ I really think I should set the membership column as 1 for free users.  I will n
 
 I am going to go to bed.  When I work on this again I am going to display the number of posts the user posted this month on the membership page and continue with the tutorial.  
 
+It is Tuesday morning and I have plenty of work to do at PAHO but I am going to do a wam up with policy bubble.  If I don't I am going to get very irritable with my clients for for working on their stuff before my own.  Also I should get some exercise today around 3.  I should just go for a simple jog/walk.
+
+Now I just need to get the user's posts for this month.  I was thinking of using the where clause in a DQL query generator.  I will need to learn how to say where month equals this month in the query.  Maybe I should use php.  Also I will need to get the count as well.  I will do my best to use DQL but I may have to use PHP.  I will look at the DQL docs.  
+
+Well I have a bunch I need to do at work.  
+
+https://stackoverflow.com/questions/851236/where-clause-to-find-all-records-in-a-specific-month
+
+https://stackoverflow.com/questions/5347217/simplest-way-to-display-current-month-and-year-like-aug-2016-in-php
+
+https://stackoverflow.com/questions/25886829/select-count-in-doctrine-dql-with-left-join-manytomany-unidirectional-relation
+
+https://stackoverflow.com/questions/18826836/how-can-i-use-sqls-year-month-and-day-in-doctrine2
+
+https://github.com/beberlei/DoctrineExtensions
+
+https://stackoverflow.com/questions/23117061/how-to-implement-beberlei-doctrine-extensions-in-zend-framework-2?rq=1
+
+
+
+   
+
 
 
 
