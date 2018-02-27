@@ -86,6 +86,10 @@ Stack trace:
 
 I am getting this error.  I don't know why the Index Controller Factory Can't get the membership manager.  Seriously what is going on here?  I have spent about 20 minutes or more looking at the code.  Well I put the app in dev mode using composer and now it is working.  I guess it got scared that I was going to look at the compiled config file and decided to work.  What happens if I turn off dev mode?  I get the same error.  Perhaps I don't have the right setting for production.  It was the config cache.  So I can leave it in production mode but with the config cache disabled.  
 
+I really think I should set the membership column as 1 for free users.  I will need to update the create user function to set this field as one when the user is created.  Done.  I just need to remember to update my dev db at work so that all users have membership status of 1. 
+
+I am going to go to bed.  When I work on this again I am going to display the number of posts the user posted this month on the membership page and continue with the tutorial.  
+
 
 
 
