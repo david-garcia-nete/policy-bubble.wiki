@@ -114,7 +114,37 @@ https://www.statisticbrain.com/average-cost-of-hard-drive-storage/
 
 This article says that storing 1 GB costs little so I need to keep that in mind when I am trying to make a profit.  This is a no brainer but I am just thinking about it again.
 
-OK.  I am going to continue with the tutorial later.  
+OK.  I am going to continue with the tutorial later.
+
+An error occurred
+An error occurred during execution; please try again later.
+Additional information:
+PayPal\Exception\PayPalConnectionException
+File:
+/var/www/html/vendor/paypal/rest-api-sdk-php/lib/PayPal/Core/PayPalHttpConnection.php:202
+Message:
+Got Http response code 400 when accessing https://api.sandbox.paypal.com/v1/payments/payment.
+Stack trace:
+#0 /var/www/html/vendor/paypal/rest-api-sdk-php/lib/PayPal/Transport/PayPalRestCall.php(78): PayPal\Core\PayPalHttpConnection->execute('{"intent":"sale...')
+#1 /var/www/html/vendor/paypal/rest-api-sdk-php/lib/PayPal/Common/PayPalResourceModel.php(104): PayPal\Transport\PayPalRestCall->execute(Array, '/v1/payments/pa...', 'POST', '{"intent":"sale...', Array)
+#2 /var/www/html/vendor/paypal/rest-api-sdk-php/lib/PayPal/Api/Payment.php(576): PayPal\Common\PayPalResourceModel::executeCall('/v1/payments/pa...', 'POST', '{"intent":"sale...', NULL, Object(PayPal\Rest\ApiContext), Object(PayPal\Transport\PayPalRestCall))
+#3 /var/www/html/module/Application/src/Controller/IndexController.php(189): PayPal\Api\Payment->create(Object(PayPal\Rest\ApiContext))
+#4 /var/www/html/vendor/zendframework/zend-mvc/src/Controller/AbstractActionController.php(78): Application\Controller\IndexController->membershipAction()
+#5 /var/www/html/vendor/zendframework/zend-eventmanager/src/EventManager.php(322): Zend\Mvc\Controller\AbstractActionController->onDispatch(Object(Zend\Mvc\MvcEvent))
+#6 /var/www/html/vendor/zendframework/zend-eventmanager/src/EventManager.php(179): Zend\EventManager\EventManager->triggerListeners(Object(Zend\Mvc\MvcEvent), Object(Closure))
+#7 /var/www/html/vendor/zendframework/zend-mvc/src/Controller/AbstractController.php(106): Zend\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Zend\Mvc\MvcEvent))
+#8 /var/www/html/vendor/zendframework/zend-mvc/src/DispatchListener.php(138): Zend\Mvc\Controller\AbstractController->dispatch(Object(Zend\Http\PhpEnvironment\Request), Object(Zend\Http\PhpEnvironment\Response))
+#9 /var/www/html/vendor/zendframework/zend-eventmanager/src/EventManager.php(322): Zend\Mvc\DispatchListener->onDispatch(Object(Zend\Mvc\MvcEvent))
+#10 /var/www/html/vendor/zendframework/zend-eventmanager/src/EventManager.php(179): Zend\EventManager\EventManager->triggerListeners(Object(Zend\Mvc\MvcEvent), Object(Closure))
+#11 /var/www/html/vendor/zendframework/zend-mvc/src/Application.php(332): Zend\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Zend\Mvc\MvcEvent))
+#12 /var/www/html/public/index.php(40): Zend\Mvc\Application->run()
+#13 {main}
+
+I am getting this error.  This is unexpected.  What is going on here.  Why can't it access the URL?
+
+It is dying in the try catch not after the try catch.  Maybe it has something to do with how I am getting the total.
+
+Alright everything is working.  I can continue with the tutorial after I finish some work for PAHO.  
 
 
 
