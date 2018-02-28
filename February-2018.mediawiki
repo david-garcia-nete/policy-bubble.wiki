@@ -108,6 +108,16 @@ https://github.com/beberlei/DoctrineExtensions
 
 https://stackoverflow.com/questions/23117061/how-to-implement-beberlei-doctrine-extensions-in-zend-framework-2?rq=1
 
+Great.  I got the membership level and the month user post count on the membership page.  Now I can continue with the tutorial.    I am going to get ready for bed but I just want to note that I am charging about $1 per post and the biggest part of the post is the video limit.  
+
+https://www.statisticbrain.com/average-cost-of-hard-drive-storage/
+
+This article says that storing 1 GB costs little so I need to keep that in mind when I am trying to make a profit.  This is a no brainer but I am just thinking about it again.
+
+OK.  I am going to continue with the tutorial later.  
+
+
+
 
 
    
