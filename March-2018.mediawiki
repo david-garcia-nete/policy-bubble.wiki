@@ -6,7 +6,9 @@ I need to store the membership level in the session variable and or the database
 
 Alright.  It looks like I have the minimum I need to set the membership with paypal.  Let me test it.  Also if the user wants to pay again I need to say hey you already paid.  This is working.  I am going to commit.
 
-So what do I need to do now?  Instead of a subscription I am thinking I should just let users buy posts.  For example if they buy 100 posts they could take a year to use it if they want.  That would be easier for me as well.  I will need to think about these things.  I am going to take a break from this.    
+So what do I need to do now?  Instead of a subscription I am thinking I should just let users buy posts.  For example if they buy 100 posts they could take a year to use it if they want.  That would be easier for me as well.  I will need to think about these things.  I am going to take a break from this.  Well it's kind of hard to deviate from the original plan.  I will just need to remember to set up recurring payments.  
+
+Wow.  It looks like recurring payments costs money.  Perhaps I should just set the membership to free after a month and the user would have to pay each month for posts.  Wow.  I need to think about all this.  I could say on the membership page "Your membership will end at the end of the month."  I will need a script that sets all the users' membership to free at the start of the month.  Or I can just say Paid this month: Yes/No.  I could check the transaction table to see if there is a transaction for this month for that user. 
 
 
 
