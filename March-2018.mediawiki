@@ -12,5 +12,7 @@ Wow.  It looks like recurring payments costs money.  Perhaps I should just set t
 
 Recurring payments is not free.  What I should do then is the following.  When the user posts I should check if there is a transaction for the month as well as check how many posts the user has posted this month.  If the posts are greater than what the transaction permits then I should take the user to the membership page.  On the membership page I should say at the top above My Membership: xxx  I should say Membership Expires After One Month.  Then I should look at the transaction table for this month to see the user's membership status, not the user table.  Simple as that.    
 
+I need to create a migrate script.  It should add three columns to the paypal transaction table.  membership, date_created, date_completed.  OK on the membership page I need to check the transaction table for this month for a transaction for the user.  I should get the latest completed transaction for this month.  If there is none then I should say free.  
 
+Alright.  The membership page is showing the membership based on the transaction table.  Now I need to make sure the correct info is being saved to this table.  
     
