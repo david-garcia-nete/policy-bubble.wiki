@@ -10,6 +10,7 @@ So what do I need to do now?  Instead of a subscription I am thinking I should j
 
 Wow.  It looks like recurring payments costs money.  Perhaps I should just set the membership to free after a month and the user would have to pay each month for posts.  Wow.  I need to think about all this.  I could say on the membership page "Your membership will end at the end of the month."  I will need a script that sets all the users' membership to free at the start of the month.  Or I can just say Paid this month: Yes/No.  I could check the transaction table to see if there is a transaction for this month for that user. 
 
+Recurring payments is not free.  What I should do then is the following.  When the user posts I should check if there is a transaction for the month as well as check how many posts the user has posted this month.  If the posts are greater than what the transaction permits then I should take the user to the membership page.  On the membership page I should say at the top above My Membership: xxx  I should say Membership Expires After One Month.  Then I should look at the transaction table for this month to see the user's membership status, not the user table.  Simple as that.    
 
 
     
