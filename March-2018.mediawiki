@@ -20,5 +20,7 @@ Alright.  I am done on the membership page.  Now I just need to update the add n
 
 Alright I am going to update the add new post method to check the post limit and redirect accordingly.  How am I going to check the post limit?  Well first I need to get the posts for the month.  Also I may want to use the membership manager.  I could create a method called check post limit.  It could get the posts for the month and get the last completed membership payment in the transaction table.  If the count is greater than the limit redirect accordingly.
 
-I want to get the limit for the membership and then do a comparison.  Perhaps I can just create a dictionary in the method.  Alright I finished checking the post limit.  I just need to test it.  I also need to consider what will happen if the user has paid for bronze, reaches the limit and then pays for silver.  Does that mean that the user can only post 25 if they paid $35.  I need to come to my room now.  I will think about this in my room.    
+I want to get the limit for the membership and then do a comparison.  Perhaps I can just create a dictionary in the method.  Alright I finished checking the post limit.  I just need to test it.  I also need to consider what will happen if the user has paid for bronze, reaches the limit and then pays for silver.  Does that mean that the user can only post 25 if they paid $35.  I need to come to my room now.  I will think about this in my room.   
+
+After I test this there will be some non functional and functional requirements I will need to address.  Let me test this now.  Now it's working. 
     
