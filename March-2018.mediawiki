@@ -22,5 +22,5 @@ Alright I am going to update the add new post method to check the post limit and
 
 I want to get the limit for the membership and then do a comparison.  Perhaps I can just create a dictionary in the method.  Alright I finished checking the post limit.  I just need to test it.  I also need to consider what will happen if the user has paid for bronze, reaches the limit and then pays for silver.  Does that mean that the user can only post 25 if they paid $35.  I need to come to my room now.  I will think about this in my room.   
 
-After I test this there will be some non functional and functional requirements I will need to address.  Let me test this now.  Now it's working. 
+After I test this there will be some non functional and functional requirements I will need to address.  Let me test this now.  Now it's working. Now what should I do.  I think I should put the live credentials in and test it.  
     
