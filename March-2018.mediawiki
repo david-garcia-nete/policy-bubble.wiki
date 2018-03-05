@@ -40,5 +40,15 @@ Well I am tempted to make a profile page but I don't want this site to be as cen
 
 I think after I do a my tags box the site will actually be quite useful.  I could start adding analytics.  However I think I should focus on some of those non functional requirements. Setting up ssl would not be a bad idea.  However I don't want users to get a false sense of security.  I don't think I should do ssl until I have snort in place or something similar.  Anyway I should add a button to the user settings page so that users can disable their accounts.  Well that is not necessary either because all posts are anonymous and it is really easy to delete a post.  So I am going to focus my attention on the my tags box and writing more articles and getting users.  I need to take it one step at a time.  I will create the my tags box and write another article.  Now I must go to sleep so I will have to do it tomorrow. It won't be that hard anyway.   
 
-I will need to remember that the my tags box should only appear if the user is logged in.  Also the functions that create it will need a user id so I will have to consider that as well.  I can just check if the user has an identity.  If not I can skip the code.  
+I will need to remember that the my tags box should only appear if the user is logged in.  Also the functions that create it will need a user id so I will have to consider that as well.  I can just check if the user has an identity.  If not I can skip the code. 
+
+I am going to add the my post box as a programming exercise this morning and maybe posts another post.  Then I need to do some stuff for the client. Also I might want to look for another job in another city.  I am suffering.  However I will be patient.  
+
+I am a little confused about the existing tag cloud algorithm.  First of all I think it should cont the records using sql no php.  I may fix this but first I just want to get My Tag Cloud to work.  So what is the algorithm doing?  It is getting the cound of all the posts that have a tag.  Then it gets all the tags.  For each tag it counts the posts with that tag. If > 0 it adds the tag name to the tag cloud with the post count.  Then it normalizes the tag popularity.  So if I want to make a my tag cloud I will need to get all my posts.  Should I compare the popularity of my tags among my posts of among all posts.  I should do it with my tags.  So I think I should create a new method for readability.
+
+Unfortunately there are no id's associated with tags.  Well can they repeated.  Yes.  So I should just join the id in through the post tag and post table and get the tags where the user id in the post equals the user id.  I should probably practice this with raw sql first.   
+
+     
+
+ 
     
