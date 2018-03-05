@@ -34,6 +34,8 @@ Also I wonder why I keep getting signed out.  Perhaps I can write the video to t
 
 = Usage =
 
-For now I am going to try and get my paragraph spaces to appear.  
+For now I am going to try and get my paragraph spaces to appear.  Also I need to limit the text on the blog page.  So how I am going to get the new lines?  What do they look like in the database?  Perhaps I can debug this.  OK.  I fixed both problems.  What should I do now?  I was thinking about doing a search bar or adding user profile pages.  How would that benefit my first post or subsequent posts?  Well it is kind of odd that my first post talks about my life but there is no indicator of who I am.  Given the nature of my site it ca't be assumed that more and more posts are going to help others understand who I am.  In fact everyone's posts go to one place.  More sophisticated sites like facebook, amazon, and twitter use algorithms to filter the news feed based on selections the user has made.  I think I could filter based on tags the user has made.  As the user makes more and more tags the content would get more and more filtered.  That is a great idea but I don't want to do that right now.  I should allow the user to filter based on their tags.  Below the popular tags I could have a My Tags box so user could filter on things they are interested in.  However I think the user page is most important right now.  
+
+Well  
   
     
