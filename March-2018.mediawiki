@@ -55,6 +55,8 @@ $tags = $this->entityManager->getRepository(Tag::class)
 
 I will need to create a tag repo and join in the post table.  Done.  I am going to test now.
 
+I just realized that I should keep the membership button on the home page.  That way visitors will know that this site has potential.  However if the user is not logged in it should take them to the login page.  Or I could just leave it how it is.  Well it would be a good idea to keep too many people from joining who are going to leave the site when they realize they must pay.  Also with the my favorite tags I could maybe put a please log in prompt.  However I think the site is fine how it is.  If people post crap and I deal with it.  
+
  
 
 
