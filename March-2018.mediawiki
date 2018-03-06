@@ -61,6 +61,8 @@ I was thinking about a few things I should do.  Elena is going to write her firs
 
 Also I should limit the video to 1 GB.  Since I only have 8 GB on my micro instance that can fill up pretty quick.  Also I should add SSL because users will want to know that no one is sniffing their passwords. I can do the file limits pretty quick.  Also I can start looking at ssl but I will save the language option for latter.   
 
+Alright I requested the certificate.  I need to wait 30 minutes.  I am going to do work for Travis.
+
  
 
 
