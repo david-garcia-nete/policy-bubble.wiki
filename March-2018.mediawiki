@@ -57,6 +57,10 @@ I will need to create a tag repo and join in the post table.  Done.  I am going 
 
 I just realized that I should keep the membership button on the home page.  That way visitors will know that this site has potential.  However if the user is not logged in it should take them to the login page.  Or I could just leave it how it is.  Well it would be a good idea to keep too many people from joining who are going to leave the site when they realize they must pay.  Also with the my favorite tags I could maybe put a please log in prompt.  However I think the site is fine how it is.  If people post crap and I deal with it.  
 
+I was thinking about a few things I should do.  Elena is going to write her first article and I should allow the user to set their preferred language in the user settings page.  This will translate all the labels but the tag cloud can have both spanish and english.  
+
+Also I should limit the video to 1 GB.  Since I only have 8 GB on my micro instance that can fill up pretty quick.  Also I should add SSL because users will want to know that no one is sniffing their passwords. I can do the file limits pretty quick.  Also I can start looking at ssl but I will save the language option for latter.   
+
  
 
 
