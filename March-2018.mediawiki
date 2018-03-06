@@ -65,6 +65,16 @@ Alright I requested the certificate.  I need to wait 30 minutes.  I am going to 
 
 https://www.youtube.com/watch?v=5ouIWJchfFA
 
+I think I should use an Amazon linux box because it will make doing ssl according to the video above much easier.
+
+While I am at it I might as well get PB ready for scaling.
+
+https://www.youtube.com/watch?v=xkSIBeS_M7w&list=PLfdtiltiRHWE0uv1ZEL5d3Jt4i3qU-607
+
+I am going to watch this tut on using s3 for streaming videos and storing files.  I think with will solve my worries about media storage since amazon makes it most cheap in s3.  Also I will set up and RDS.  I will also do the preferred language setting in the user setting page.
+
+Then I can focus on scaling.  It should be a lot easier if I use RDS, S3 and EC2.  :) :+1: 
+
  
 
 
