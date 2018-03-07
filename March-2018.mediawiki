@@ -75,6 +75,8 @@ I am going to watch this tut on using s3 for streaming videos and storing files.
 
 Then I can focus on scaling.  It should be a lot easier if I use RDS, S3 and EC2.  :) :+1: 
 
+https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04
+
  
 
 
