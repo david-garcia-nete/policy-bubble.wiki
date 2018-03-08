@@ -93,6 +93,50 @@ Access key
 Access key ID,Secret access key
 AKIAI7WS74G66LJ3O7AQ,skHxwFXPB1ywKyHCSlYPMII1tMwbjqJI927KIQQQ
 
+An error occurred
+An error occurred during execution; please try again later.
+Additional information:
+Aws\Exception\CredentialsException
+File:
+C:\Apache24\htdocs\policybubble2\vendor\aws\aws-sdk-php\src\Credentials\InstanceProfileProvider.php:88
+Message:
+Error retrieving credentials from the instance profile metadata server. (cURL error 7: Failed to connect to 169.254.169.254 port 80: Network unreachable (see http://curl.haxx.se/libcurl/c/libcurl-errors.html))
+Stack trace:
+#0 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(203): Aws\Credentials\InstanceProfileProvider->Aws\Credentials\{closure}(Object(GuzzleHttp\Exception\ConnectException))
+#1 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(156): GuzzleHttp\Promise\Promise::callHandler(2, Array, Array)
+#2 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\TaskQueue.php(47): GuzzleHttp\Promise\Promise::GuzzleHttp\Promise\{closure}()
+#3 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\guzzle\src\Handler\CurlMultiHandler.php(96): GuzzleHttp\Promise\TaskQueue->run()
+#4 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\guzzle\src\Handler\CurlMultiHandler.php(123): GuzzleHttp\Handler\CurlMultiHandler->tick()
+#5 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(246): GuzzleHttp\Handler\CurlMultiHandler->execute(true)
+#6 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(223): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#7 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(267): GuzzleHttp\Promise\Promise->waitIfPending()
+#8 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(225): GuzzleHttp\Promise\Promise->invokeWaitList()
+#9 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(62): GuzzleHttp\Promise\Promise->waitIfPending()
+#10 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Coroutine.php(65): GuzzleHttp\Promise\Promise->wait()
+#11 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(246): GuzzleHttp\Promise\Coroutine->GuzzleHttp\Promise\{closure}(true)
+#12 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(223): GuzzleHttp\Promise\Promise->invokeWaitFn()
+#13 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(62): GuzzleHttp\Promise\Promise->waitIfPending()
+#14 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Coroutine.php(85): GuzzleHttp\Promise\Promise->wait(false)
+#15 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(273): GuzzleHttp\Promise\Coroutine->wait(false)
+#16 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(225): GuzzleHttp\Promise\Promise->invokeWaitList()
+#17 C:\Apache24\htdocs\policybubble2\vendor\guzzlehttp\promises\src\Promise.php(62): GuzzleHttp\Promise\Promise->waitIfPending()
+#18 C:\Apache24\htdocs\policybubble2\vendor\aws\aws-sdk-php\src\AwsClientTrait.php(58): GuzzleHttp\Promise\Promise->wait()
+#19 C:\Apache24\htdocs\policybubble2\vendor\aws\aws-sdk-php\src\AwsClientTrait.php(77): Aws\AwsClient->execute(Object(Aws\Command))
+#20 C:\Apache24\htdocs\policybubble2\module\Application\src\Service\ImageManager.php(240): Aws\AwsClient->__call('putObject', Array)
+#21 C:\Apache24\htdocs\policybubble2\module\Application\src\Controller\PostController.php(340): Application\Service\ImageManager->saveTempFiles(32)
+#22 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-mvc\src\Controller\AbstractActionController.php(78): Application\Controller\PostController->editAction()
+#23 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-eventmanager\src\EventManager.php(322): Zend\Mvc\Controller\AbstractActionController->onDispatch(Object(Zend\Mvc\MvcEvent))
+#24 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-eventmanager\src\EventManager.php(179): Zend\EventManager\EventManager->triggerListeners(Object(Zend\Mvc\MvcEvent), Object(Closure))
+#25 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-mvc\src\Controller\AbstractController.php(106): Zend\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Zend\Mvc\MvcEvent))
+#26 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-mvc\src\DispatchListener.php(138): Zend\Mvc\Controller\AbstractController->dispatch(Object(Zend\Http\PhpEnvironment\Request), Object(Zend\Http\PhpEnvironment\Response))
+#27 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-eventmanager\src\EventManager.php(322): Zend\Mvc\DispatchListener->onDispatch(Object(Zend\Mvc\MvcEvent))
+#28 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-eventmanager\src\EventManager.php(179): Zend\EventManager\EventManager->triggerListeners(Object(Zend\Mvc\MvcEvent), Object(Closure))
+#29 C:\Apache24\htdocs\policybubble2\vendor\zendframework\zend-mvc\src\Application.php(332): Zend\EventManager\EventManager->triggerEventUntil(Object(Closure), Object(Zend\Mvc\MvcEvent))
+#30 C:\Apache24\htdocs\policybubble2\public\index.php(40): Zend\Mvc\Application->run()
+#31 {main}
+
+It looks like curl is not working.  Maybe it is because I am using my local machine.  What if I put this branch on the server?  I really don't want to develop in production.  I wish I could make a copy of production for development.  I suppose it won't hurt to switch over the branch for a moment.  If it works on the server I need to rethink how I am going to develop on localhost.  Maybe I will only develop on servers.  Or maybe I can get curl to work on my local host.  
+
 
 
  
