@@ -79,7 +79,14 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s
 
 Oh my gosh that was so easy.  
 
-OK now I need to store permanent files in S3.  I am going to follow the video playlist from code course.  I don't really want to mess up the production site so I am going to develop on my local machine.  Also I am going to create a new branch since I will be changing a bit of legacy code.  
+OK now I need to store permanent files in S3.  I am going to follow the video playlist from code course.  I don't really want to mess up the production site so I am going to develop on my local machine.  Also I am going to create a new branch since I will be changing a bit of legacy code.  Where am I going to store the config for s3?  Let me come back to this.  It depends where I need to use it.  
+
+User name,Password,Access key ID,Secret access key,Console login link
+davidgarcia,,AKIAJW56C7Z6GVXQOPLA,Zl1G1LXu4TNYnJ8NGS432mCruwwAk7Nzyq15LQw1,https://194511135192.signin.aws.amazon.com/console
+
+
+Here is the user I created in AWS IAM.  I assigned it to a group called policybubble and gave this group admin privileges.  Also this user only access access through the sdk
+
 
  
 
