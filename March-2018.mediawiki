@@ -135,7 +135,9 @@ Stack trace:
 #30 C:\Apache24\htdocs\policybubble2\public\index.php(40): Zend\Mvc\Application->run()
 #31 {main}
 
-It looks like curl is not working.  Maybe it is because I am using my local machine.  What if I put this branch on the server?  I really don't want to develop in production.  I wish I could make a copy of production for development.  I suppose it won't hurt to switch over the branch for a moment.  If it works on the server I need to rethink how I am going to develop on localhost.  Maybe I will only develop on servers.  Or maybe I can get curl to work on my local host.  
+It looks like curl is not working.  Maybe it is because I am using my local machine.  What if I put this branch on the server?  I really don't want to develop in production.  I wish I could make a copy of production for development.  I suppose it won't hurt to switch over the branch for a moment.  If it works on the server I need to rethink how I am going to develop on localhost.  Maybe I will only develop on servers.  Or maybe I can get curl to work on my local host. 
+
+Alright the buckets are working.  If I really want them to work on my local machine I will need to have an SSL connection.   
 
 
 
