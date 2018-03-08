@@ -139,6 +139,8 @@ It looks like curl is not working.  Maybe it is because I am using my local mach
 
 Alright the buckets are working.  If I really want them to work on my local machine I will need to have an SSL connection.   
 
+https://commaster.net/content/how-setup-lets-encrypt-apache-windows
+
 
 
  
