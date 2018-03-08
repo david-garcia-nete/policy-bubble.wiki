@@ -79,7 +79,7 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s
 
 Oh my gosh that was so easy.  
 
-OK now I need to store permanent files in S3.  I am going to follow the video playlist from code course.  I don't really want to mess up the production site so I am going to develop on my local machine.   
+OK now I need to store permanent files in S3.  I am going to follow the video playlist from code course.  I don't really want to mess up the production site so I am going to develop on my local machine.  Also I am going to create a new branch since I will be changing a bit of legacy code.  
 
  
 
