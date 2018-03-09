@@ -141,6 +141,8 @@ Alright the buckets are working.  If I really want them to work on my local mach
 
 https://commaster.net/content/how-setup-lets-encrypt-apache-windows
 
+Now I have a test server running that I can use for development.  I don't have to worry about whether s3 will work on my work machine.  I can even use it at home and just turn it off when I am not developing.  Soooo I just need to make sure it has it's own bucket.  How can I do that?  Perhaps I can store the bucket in the local config and then retrieve it.  I could also store the paypal credentials there.  That will be my next project before I finish the s3 branch.   
+
 
 
  
