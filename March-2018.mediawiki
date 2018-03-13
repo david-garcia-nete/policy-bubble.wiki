@@ -149,6 +149,8 @@ The config is done and working.  Now it's time to list the files.  I was not eve
 
 I also need to display the permanent files in the edit post form.  Actually I need to copy the s3 perm files to the temp dir.  I also need to delete the media files when the user deletes the post.  So right now I am working on the edit post step 2.  This function need to copy the perm files to the temp files.  How can I do that in s3.  It's 1am in the morning (although it feels like 12 am bc daylight savings was yesterday).  I am going to go to sleep now.  When I work on this again I need to finish the gettempfilesfunction.   I am going to save it with broken code.  However I put in some code that saves an s3 object to the local file system.  I can use that to copy the s3 perm files to the perm directory.
 
+Alright  finished the getTempFiles method of the image manager for s3.  Now what am I going to do?  I was going to make sure the images display on the blog.  Done.  Now what?  I need to just delete the files when the post is deleted.  Then I can do the timer thing for draft posts.  Then I can do the other media files.  
+
 
 
 
