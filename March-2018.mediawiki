@@ -153,6 +153,8 @@ Alright  finished the getTempFiles method of the image manager for s3.  Now what
 
 Alright.  I finished all the image functions for s3 minus the timer thing.  It's late and need to go to bed.  The next time I work on this I just need to continue with the s3 code course tutorial. That is I need to see how to use tockens/timers for draft posts.  Then I can go on to the video streaming video.
 
+Looking ahead.  I just watched the tocken/timer video really quickly.  So what I am going to do is check if the post is a draft.  If it is I am going to save the file using private permissions.  When the user wants to look at their draft I will again check if it is a draft and if it is I will show the media with a timer.  That's it.
+
  
 
 
