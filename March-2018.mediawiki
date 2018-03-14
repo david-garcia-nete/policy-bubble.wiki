@@ -163,6 +163,12 @@ I need to upload private and display timed everywhere.  Get to it.  I am going t
 
 Before I get confused let me specify which methods I need to update.  I need to update the ones that deal with private settings only.  I need to pass in the entire post rather than just the id and check the status and act accordingly.  
 
+Now I am just thinking about some things.  Now that I am going through all this trouble to make posts private what can I do with it?  I can let users add other users to private posts.  I can have a permission called invited post view.  So the code can check if this user has been invited to view.  If so the user can view the post.  Also I can create groups of users.  If the user is in the group then they can view the post as well.  That is really useful.  OK.  Back to work.  Done.  Now I am done with moving the images to s3!  yay!
+
+I think I should improve the name of the bucket though and the path within the bucket.  Let me do that now.  Then I can implement the changes for the other media files.  Maybe I will do the other media files another day.  It is getting late.  
+
+
+
  
 
 
