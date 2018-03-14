@@ -159,7 +159,9 @@ Looking ahead to the cloudfront video it seems that it is not necessary but it i
 
 Now I am going to do the token for the images.  I thought about cloud front.  It would be a good idea to put photos videos and audio into their own buckets.  Perhaps image.policybubble.com, video.policybubble.com, and audio.policybubble.com respectively. Later I see slow performance on video I could attach cloud front to the video bucket. Right now I am going to do the token for the images.  What I am going to do is check if the post is a draft.  If it is I am going to save the file using private permissions.  When the user wants to look at their draft I will again check if it is a draft and if it is I will show the media with a timer.  Actually I think this will be a little more complicated.  Perhaps the file should always be private.  Then, if the user has access to view the file on a page then it will be given a timer.  So actually it is going to be pretty simple.  I just need to always upload private and always display with a token.  The page view permissions are handled by the rbac so I don't need to worry about that here.  Daft posts will only be accessible by the user.  Simple.  Let's do it.
 
-I need to upload private and display timed everywhere.  Get to it.  
+I need to upload private and display timed everywhere.  Get to it.  I am going to use +480 minutes.  That is 8 hours.  Actually for images I think it is ok to do one minute because once it's downloaded it's done.  Well when I test this the image does not load.  OK this is working now but I think I should give the timer enough time.  What if the user views a post and wants to see the image larger after an hour?  I should set the limit to an hour at least.  That is when the user is logged out anyway.  Actually I should check if the post is private or public.  If it is private I should upload private and display private.  If not I should not do that.  
+
+Before I get confused let me specify which methods I need to update.  I need to update the ones that deal with private settings only.  I need to pass in the entire post rather than just the id and check the status and act accordingly.  
 
  
 
