@@ -177,6 +177,8 @@ The tag search is clear though.
 
 I made a lot of changes at work today.  More than I was expecting to.  I will need to test these changes and make sure they are working.
 
+I did some basic testing and everything seems to be working.  I am going to do some more testing before I merge the branch.  I need to do some work for PAHO or I am going to get in trouble.
+
 
 
  
