@@ -167,6 +167,14 @@ Now I am just thinking about some things.  Now that I am going through all this 
 
 I think I should improve the name of the bucket though and the path within the bucket.  Let me do that now.  Then I can implement the changes for the other media files.  Maybe I will do the other media files another day.  It is getting late.  
 
+Alright the image manager is completely done.  Now I just need to make the video and audio managers looks just like them.  Then this branch will be done and I can continue posting articles on PB.  
+
+I the future I will need to let users get to any tag they want.  That means adding a tag search bar.  Also I can make the tags in the post view clickable.  I think I will do that next.  It makes sense that users should be able to search tags.  Also a tag search is the simplest search I can do.  I should probably do the tag search before making the tags clickable in the view but they should both be quite easy.  I am getting excited.
+
+As for the private posts.  It will be good to share private posts with users but all users are anonymous.  I will think about that later.  
+
+The tag search is clear though.      
+
 
 
  
