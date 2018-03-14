@@ -179,6 +179,7 @@ I made a lot of changes at work today.  More than I was expecting to.  I will ne
 
 I did some basic testing and everything seems to be working.  I am going to do some more testing before I merge the branch.  I need to do some work for PAHO or I am going to get in trouble.
 
+I'm not sure why I am getting a folder called temp when I upload a video. That is so weird.  Well everything seems to be working now.  However I discovered that need to refine and test some more what happens to the child and parent post displays when a post switched between draft and published.  I don't have time for that right now so I will do it later.
 
 
  
