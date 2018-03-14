@@ -155,7 +155,11 @@ Alright.  I finished all the image functions for s3 minus the timer thing.  It's
 
 Looking ahead.  I just watched the tocken/timer video really quickly.  So what I am going to do is check if the post is a draft.  If it is I am going to save the file using private permissions.  When the user wants to look at their draft I will again check if it is a draft and if it is I will show the media with a timer.  That's it.
 
-Looking ahead to the cloudfront video it seems that it is not necessary but it improved performance.  I will be the judge of whether it is needed now or not.  It looks useful for later on if things work smoothly with out it.  Since I am trying to scale I should probably do it but I am not going to loose sleep over this.  In fact I should sleep now and think about what I just learned about cloudfront.  
+Looking ahead to the cloudfront video it seems that it is not necessary but it improved performance.  I will be the judge of whether it is needed now or not.  It looks useful for later on if things work smoothly with out it.  Since I am trying to scale I should probably do it but I am not going to loose sleep over this.  In fact I should sleep now and think about what I just learned about cloudfront.
+
+Now I am going to do the token for the images.  I thought about cloud front.  It would be a good idea to put photos videos and audio into their own buckets.  Perhaps image.policybubble.com, video.policybubble.com, and audio.policybubble.com respectively. Later I see slow performance on video I could attach cloud front to the video bucket. Right now I am going to do the token for the images.  What I am going to do is check if the post is a draft.  If it is I am going to save the file using private permissions.  When the user wants to look at their draft I will again check if it is a draft and if it is I will show the media with a timer.  Actually I think this will be a little more complicated.  Perhaps the file should always be private.  Then, if the user has access to view the file on a page then it will be given a timer.  So actually it is going to be pretty simple.  I just need to always upload private and always display with a token.  The page view permissions are handled by the rbac so I don't need to worry about that here.  Daft posts will only be accessible by the user.  Simple.  Let's do it.
+
+I need to upload private and display timed everywhere.  Get to it.  
 
  
 
