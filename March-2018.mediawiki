@@ -181,6 +181,8 @@ I did some basic testing and everything seems to be working.  I am going to do s
 
 I'm not sure why I am getting a folder called temp when I upload a video. That is so weird.  Well everything seems to be working now.  However I discovered that need to refine and test some more what happens to the child and parent post displays when a post switched between draft and published.  I don't have time for that right now so I will do it later.
 
+I will need to say response to.  If the user has made the post private after publishing it I should display a page that says this post has been made private.  Also I will have to use the post repo not the entity to get the child posts because I will need to add in the fact that the post must be published to count as a response.  What if a parent post is deleted.  I will have to say this post has been removed. 
+
 
  
 
