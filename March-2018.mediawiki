@@ -175,6 +175,8 @@ As for the private posts.  It will be good to share private posts with users but
 
 The tag search is clear though.      
 
+I made a lot of changes at work today.  More than I was expecting to.  I will need to test these changes and make sure they are working.
+
 
 
  
