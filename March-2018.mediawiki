@@ -207,7 +207,11 @@ However the method clearly exists.
 
 I also noticed that the response paginator is not working. I don't know if that is because the page is currently broken.  I am a bit tired and should probably go to bed and fix this tomorrow morning.  I tested it in production by making a response and the paginator does appear.  
 
-I am too tired to solve this problem.  I have the best intentions but this must be done in the morning.  Good night.  
+I am too tired to solve this problem.  I have the best intentions but this must be done in the morning.  Good night.
+
+It's Thursday morning.  What is going on here?  I am trying to get the count of the published responses.  Well it looks like the s3 branch is done.  I should merge it.  What am I going to do after that?  I could keep posting and I could add the tag search bar.  I am going to do some testing before I merge this branch in.  Also I noticed that I can't even edit my own post when I am an admin.  Actually everything is working fine.  I think I can merge the branch.  I just had to add the post.own.edit permission to admin.  Also I think I should make an automated test that only users can see draft posts.  
+
+Well it has been merged to production.  Now I just need to continue posting and make the tag search bar.  Now I am going to do work for the clients.  
 
    
 
