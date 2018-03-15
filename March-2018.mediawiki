@@ -213,6 +213,14 @@ It's Thursday morning.  What is going on here?  I am trying to get the count of 
 
 Well it has been merged to production.  Now I just need to continue posting and make the tag search bar.  Now I am going to do work for the clients.  
 
+I think I should start implementing the tag search now.  I just need to put a form with a text input on the page.  Then in the controller I can say if post and filter the results.  Also I should say filtered posts instead of all posts in the title.  Also I should say 'separated by commas' in the label so user know they can do that.  If there is no input it will display as all posts.
+
+I am going to start by making the form.
+
+= Tag search bar =
+
+The blog index action already searches for a tag parameter.  However I want to be able to filter on multiple tags.  So I will need to check for a post anyway.
+
    
 
 
