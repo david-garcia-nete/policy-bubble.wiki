@@ -205,6 +205,12 @@ Stack trace:
 
 However the method clearly exists.  
 
+I also noticed that the response paginator is not working. I don't know if that is because the page is currently broken.  I am a bit tired and should probably go to bed and fix this tomorrow morning.  I tested it in production by making a response and the paginator does appear.  
+
+I am too tired to solve this problem.  I have the best intentions but this must be done in the morning.  Good night.  
+
+   
+
 
  
 
