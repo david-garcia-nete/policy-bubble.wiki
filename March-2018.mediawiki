@@ -237,7 +237,9 @@ and you search test, yay then only the first should show up.
 
 There are many ways I can do this.  Maybe I can filter existing results.  So start with all posts when you click on the blog button.  Then if you search you filter.  If you search again you filter.  These are all things to think about but I am too tired now.  I should definitely sleep on this.  Maybe I can release a very basic search and continue improving it. 
 
-Perhaps I can loop in the algorithm and filter until all tags are filtered.   
+Perhaps I can loop in the algorithm and filter until all tags are filtered.   I did some thinking about how I am going to do it.  I have done this before at work.  I need to use the post manager and loop through the tags.  I need to run the query for each tag and stores the ids in their own array.  Then I can merge the arrays using a php function to find the values in each array. array intersect.
+
+
 
    
 
