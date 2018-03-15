@@ -221,6 +221,22 @@ I am going to start by making the form.
 
 The blog index action already searches for a tag parameter.  However I want to be able to filter on multiple tags.  So I will need to check for a post anyway.
 
+I am having the trouble getting that tag search bar to find posts that have one of the tags search.  For example I have two posts with the following tags.
+
+ test, this, now
+
+another, one, for, using
+
+If I search test, another Then both should show up.  Also I would like to do an exclusive search.  If you have 
+
+ test, this, now, yay
+
+another, one, for, using, yay
+
+and you search test, yay then only the first should show up.
+
+There are many ways I can do this.  Maybe I can filter existing results.  So start with all posts when you click on the blog button.  Then if you search you filter.  If you search again you filter.  These are all things to think about but I am too tired now.  I should definitely sleep on this.  Maybe I can release a very basic search and continue improving it.  
+
    
 
 
