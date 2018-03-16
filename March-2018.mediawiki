@@ -241,7 +241,9 @@ Perhaps I can loop in the algorithm and filter until all tags are filtered.   I 
 
 I can create an array called $results.  I can put the result array for each tag in an new index in $results.  Then I can loop though results.
 
-Well I finished but I am getting a weird test result.  When I type 'test, another' I get the post with test, this, now.  I'm not sure why this one is showing up.  I should probably give policy bubble a break though.  Elena is pretty mad at me for giving her little attention.  Also I need to work harder at work.  The good news is that PB is ready to support lots of users.  I can post articles and take a break from coding for a while.  
+Well I finished but I am getting a weird test result.  When I type 'test, another' I get the post with test, this, now.  I'm not sure why this one is showing up.  I should probably give policy bubble a break though.  Elena is pretty mad at me for giving her little attention.  Also I need to work harder at work.  The good news is that PB is ready to support lots of users.  I can post articles and take a break from coding for a while.  This branch is done.  It works great.
+
+
 
 
 
