@@ -247,10 +247,13 @@ Well I finished but I am getting a weird test result.  When I type 'test, anothe
 
 
 
-   
+   Hi Scott.  How are you?  Here is the Web site I was telling you about.  Check it out and let me know what you think.  policybubble.com
+
+It’s a good start.
+
+You need to have an “About” pull down in the menu.  This is where you need to describe what you do and what the benefit is to your target client.    I would also suggest a demo of what they see once they are a member.   Once you get going you will need to have a “Testimonials” section
 
 
- 
 
 
 
