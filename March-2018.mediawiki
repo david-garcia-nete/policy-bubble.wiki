@@ -257,7 +257,7 @@ You need to have an “About” pull down in the menu.  This is where you need t
 
 I am going to start putting some data visualizations.  Should a create a new module?  Should I store the visualization pages in the application module?
 
-I created the phtml file but the svg is not getting recognized.  
+I created the phtml file but the svg is not getting recognized.  OK I got the example to work but I don't think another popular tag cloud is what I need right now.  After talking to Scott I starting thinking about the data visualizations.  Given my career history I think it is pretty important.   I don't have much data though.  However I just need to plan what data visualizations will be useful and how I am going to get the data.  I though the blog was a good idea.  I just need some time to think and pray.  I need to get away from PB for a while so I can look at the big picture.  I need to think about the data and everything.  
 
 
 
