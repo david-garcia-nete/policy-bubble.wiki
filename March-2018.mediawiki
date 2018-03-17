@@ -255,7 +255,7 @@ You need to have an “About” pull down in the menu.  This is where you need t
 
 = Analysis =
 
-I am going to start putting some data visualizations.  
+I am going to start putting some data visualizations.  Should a create a new module?  Should I store the visualization pages in the application module?
 
 
 
