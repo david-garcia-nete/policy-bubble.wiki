@@ -253,6 +253,10 @@ It’s a good start.
 
 You need to have an “About” pull down in the menu.  This is where you need to describe what you do and what the benefit is to your target client.    I would also suggest a demo of what they see once they are a member.   Once you get going you will need to have a “Testimonials” section
 
+= Analysis =
+
+I am going to start putting some data visualizations.  
+
 
 
 
