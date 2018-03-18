@@ -260,6 +260,16 @@ I am going to start putting some data visualizations.  Should a create a new mod
 I created the phtml file but the svg is not getting recognized.  OK I got the example to work but I don't think another popular tag cloud is what I need right now.  After talking to Scott I starting thinking about the data visualizations.  Given my career history I think it is pretty important.   I don't have much data though.  However I just need to plan what data visualizations will be useful and how I am going to get the data.  I though the blog was a good idea.  I just need some time to think and pray.  I need to get away from PB for a while so I can look at the big picture.  I need to think about the data and everything.  
 
 
+I think one thing I should work on next is getting people to be able to share private posts with other users or groups.  That way if an organization such as paho wants to share policies they can keep things private.  I need to think about the best way to do that?  How do other sites keep posts private?  Well youtube has private and unlisted videos.  Assemba and tfs give a license to the application to an organizations.  Once they have the license they can create projects, groups and users and share content.  I think I may need to give admin privileges to users.  Something along these lines.  
+
+So for example you could create a policy project, invite users to that project and only those users could see the posts in the policy project.  Or maybe you could keep a post private.  Then when someone you want to goes to the page instead of saying access denied it would say add a password to view this post.  Honestly I don't know.
+
+All I know is that this is supposed to be a public opinion site and some things need to be built in from the beginning.  One thing I was thinking is the money issue.  Also I was thinking of add more fields to the post.  Perhaps I could add a field called dollar amount.  For example for a post on a border wall you could say this would cost 13 billion dollars.
+
+Well I really don't know.  Perhaps I should create a new policy bubble post.  I need to start blogging because I could just get visitors who are trying to learn.  I know a lot of things and maybe someone would google something I know and they would read it on policy bubble and learn it where they can't learn that anywhere else.  Policy bubble is supposed to be a source of educated facts so I might as well start putting educated facts there.  
+
+Also I need to put the best analysis of policies I can put.  For example I could put several perspectives on the border wall.  Again I should not touch issues I don't know about.  I should keep posting and get more experience with policy bubble.  I will know what to implement next if I keep on posting.  
+
 
 
 
