@@ -272,7 +272,7 @@ Also I need to put the best analysis of policies I can put.  For example I could
 
 I have done some thinking.  What I need to do next is update the user settings page.  I need to puta link to a demographics form.  I also need to put a link to a delete account form.  Then in the post form I need to put a field called feeling.  The options would be a range of emotions.  Also I should save the membership level with the post.  Then I can run reports that say 60% or Hispanics feel happy about xxx xxxx tags that have a good membership and make less than 50000.  There are 700 total.  
 
-I am a little worried that people’s posts will get lost in the haystack.  Well that is up to the people to add plenty of tags. I could also run a report based on a previous one.  I could say of these 20 feel Max about xxx and are from xxx.  There are a lot of possibilities.
+I am a little worried that people’s posts will get lost in the haystack.  Well that is up to the people to add plenty of tags. I could also run a report based on a previous one.  I could say of these 20 feel Max about xxx and are from xxx.  There are a lot of possibilities. Charging people to post not only helps me with my server costs. It also helps me know that people are not voting too much and it also shows how people behave at various income levels. 
 
 
 
