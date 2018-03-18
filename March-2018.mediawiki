@@ -270,6 +270,10 @@ Well I really don't know.  Perhaps I should create a new policy bubble post.  I 
 
 Also I need to put the best analysis of policies I can put.  For example I could put several perspectives on the border wall.  Again I should not touch issues I don't know about.  I should keep posting and get more experience with policy bubble.  I will know what to implement next if I keep on posting.  
 
+I have done some thinking.  What I need to do next is update the user settings page.  I need to puta link to a demographics form.  I also need to put a link to a delete account form.  Then in the post form I need to put a field called feeling.  The options would be a range of emotions.  Also I should save the membership level with the post.  Then I can run reports that say 60% or Hispanics feel happy about xxx xxxx tags that have a good membership and make less than 50000.  There are 700 total.  
+
+I am a little worried that people’s posts will get lost in the haystack.  Well that is up to the people to add plenty of tags.  
+
 
 
 
