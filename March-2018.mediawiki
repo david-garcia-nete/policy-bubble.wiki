@@ -290,6 +290,8 @@ I might abandon this branch and just save the geo location with the post.
 
 https://github.com/jenzri-nizar/zf3-geolocation
 
+Perhaps I will add a location input to the search.  
+
 
 
 
