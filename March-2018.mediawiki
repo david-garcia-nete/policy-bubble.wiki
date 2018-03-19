@@ -282,7 +282,7 @@ Should I create a new table for the demographic info or should I add it to the u
 
 I think I should put excel exports on PB so people can take the data and use it.  Well maybe not.  We will see what is better for God's sake.
 
-I am going to sleep.  I can continue with these tasks tomorrow.  
+I am going to sleep.  I can continue with these tasks tomorrow.  I'm not sure what I should do with the user name if I am never going to use it.  Maybe I should not ask for it during registration and maybe I should not display it.  Or maybe I can update it on the account status page.  Really I am not using it.  I should not worry about this too much.  
 
 
 
