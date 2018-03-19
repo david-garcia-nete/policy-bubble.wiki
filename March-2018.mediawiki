@@ -282,7 +282,9 @@ Should I create a new table for the demographic info or should I add it to the u
 
 I think I should put excel exports on PB so people can take the data and use it.  Well maybe not.  We will see what is better for God's sake.
 
-I am going to sleep.  I can continue with these tasks tomorrow.  I'm not sure what I should do with the user name if I am never going to use it.  Maybe I should not ask for it during registration and maybe I should not display it.  Or maybe I can update it on the account status page.  Really I am not using it.  I should not worry about this too much.  
+I am going to sleep.  I can continue with these tasks tomorrow.  I'm not sure what I should do with the user name if I am never going to use it.  Maybe I should not ask for it during registration and maybe I should not display it.  Or maybe I can update it on the account status page.  Really I am not using it.  I should not worry about this too much. 
+
+In addition to providing ways for users to show that their policy beliefs are real I should also provide ways for them to show that their demographic information is real.  Perhaps they could get a signed certificate from a local office.  Perhaps policy bubble could offer signed certificates.  I will think more about this later.  Perhaps PB could verify the IP and say the IP has been verified.  
 
 
 
