@@ -297,7 +297,7 @@ If I want to add geolocation I would just need to add some fields to the post.  
 http://www.geoplugin.com/webservices/php
 https://www.psce.com/en/blog/2012/06/01/implementing-efficient-geo-ip-location-system-in-mysql/
 
-Well I think I should create a separate entity because there is so much useful information.  
+Well I think I should create a separate entity because there is so much useful information.  I was thinking I can filter the blog automatically by location like him yak does.  
 
 
 
