@@ -299,6 +299,8 @@ https://www.psce.com/en/blog/2012/06/01/implementing-efficient-geo-ip-location-s
 
 Well I think I should create a separate entity because there is so much useful information.  I was thinking I can filter the blog automatically by location like him yak does.  I created the migration file and the entity.  Now I just need to create the geolocationManager using the file from the web site.  I created the geoPlugin service.  Now I need to update the post manager to update the geographic table when a post is added or updated.  Then I need to display this into in the blog and post view pages.  Then I need to add a the fields to the search.
 
+I finished the code to save and and display the geography but I am having problems testing it.  First of all the post manager is not getting the geography for the post on update.  That is understandable because none has been created.  However even if the geography did exist $post->getGeogrpahy will not get it if I dont have the join annotation set for geography in the post entity.  Basically I need to create a post and then copy that geography for the other posts.   
+
 
 
 
