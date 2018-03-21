@@ -313,6 +313,8 @@ HTTP ERROR 500
 
 The error log says this which doesn't make sense.  It says 134217728 bytes exhausted (tried to allocate 262144 bytes).  But the limit is much greater that what was attempted.  What the heck?
 
+line 284 is where the post is set for the geography in the post entity: $geography->setPost($this); However I don't think the post even has a geography at this point.  I think there is an infinite loop going on here.  Let me fix that.  It seems to have worked but the region was not set.  
+
 
 
 
