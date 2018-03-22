@@ -328,6 +328,10 @@ $geography = $this->entityManager->getRepository(Geography::class)
 
 Working.  Now I need to add the search fields.  Also I will need to update the analysis page to have the country count, region count and city count.  After this I think I should do the copyright. https://www.wikihow.com/Copyright-Software  OK I filled the copyright form out.  After I finish this branch I am going to pay, upload and submit.  I should probably do this every year.
 
+Now I need to add the search fields.  Also I will need to update the analysis page to have the country count, region count and city count. 
+
+
+
 
 
 
