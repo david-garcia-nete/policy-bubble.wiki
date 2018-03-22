@@ -340,7 +340,7 @@ $result = call_user_func_array('array_intersect', $results);
 
 only get values that are in all arrays.  If there is on array with values the values are obviously not in all arrays.  I would like to do something else in this case but how to I know when this case exists.  How do I know that only one array in results has results?  I could set a flag and loop though.  If I discover that there is only one with count greater than 0 then I can just use this array.  How to I get this array?  I could just loop though it again and get the one greater than one. 
 
-
+Will also I decided not to add empty arrays.  It seems to allow me to search for one tag and even one tag and one country but not just one country.  If I var dump I see there is an array of ids.  Why didn't it use that array of IDs?  I doesnt make any sense.  I am going to leave.  Maybe I will get an aha moment.
 
 
 
