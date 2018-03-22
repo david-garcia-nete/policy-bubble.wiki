@@ -330,6 +330,7 @@ Working.  Now I need to add the search fields.  Also I will need to update the a
 
 Now I need to add the search fields.  Also I will need to update the analysis page to have the country count, region count and city count. 
 
+I really need to think how I am going to do the geographic search.  Am I going to let users choose more than on place for each fields.  probably not.  Also the tags search get all the posts with certain tags.  I suppose it is ok because I am going to do the array intersect.  
 
 
 
