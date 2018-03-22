@@ -334,6 +334,13 @@ I really need to think how I am going to do the geographic search.  Am I going t
 
 I need to figure out why the tag search still does not work well when one tag is searched.  Well I had to remove the code.  I tried checking the length of the results array and using this to decide about using the array intersect but it does not seem to help.
 
+I just need to think about what is going on here.  The 
+
+$result = call_user_func_array('array_intersect', $results);
+
+only get values that are in all arrays.  If there is on array with values the values are obviously not in all arrays.  I would like to do something else in this case but how to I know when this case exists.  How do I know that only one array in results has results?  I could set a flag and loop though.  If I discover that there is only one with count greater than 0 then I can just use this array.  How to I get this array?  I could just loop though it again and get the one greater than one. 
+
+
 
 
 
