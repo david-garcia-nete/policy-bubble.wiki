@@ -379,6 +379,27 @@ Actually the coutry count is stupid because all posts have a country!  I am goin
 
 I need to remember to delete the geography when I delete a post.  Also I am not getting the region for Washington dc.  I should also remove the tags.  I will do this later.  I need to work for PAHO.  Also the remember me button is not working on the login page.
 
+array (
+  'geoplugin_request' => '38.100.10.130',
+  'geoplugin_status' => 200,
+  'geoplugin_credit' => 'Some of the returned data includes GeoLite data created by MaxMind, available from http://www.maxmind.com.',
+  'geoplugin_city' => 'Washington',
+  'geoplugin_region' => 'DC',
+  'geoplugin_areaCode' => '202',
+  'geoplugin_dmaCode' => '511',
+  'geoplugin_countryCode' => 'US',
+  'geoplugin_countryName' => 'United States',
+  'geoplugin_continentCode' => 'NA',
+  'geoplugin_latitude' => '38.8979',
+  'geoplugin_longitude' => '-77.0417',
+  'geoplugin_regionCode' => 'DC',
+  'geoplugin_regionName' => NULL,
+  'geoplugin_currencyCode' => 'USD',
+  'geoplugin_currencySymbol' => '$',
+  'geoplugin_currencySymbol_UTF8' => '$',
+  'geoplugin_currencyConverter' => '1',
+)
+
 
 
 
