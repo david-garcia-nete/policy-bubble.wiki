@@ -371,7 +371,11 @@ I deleted a geography because I saw two with postid 22.  I'm not sure if that is
 
 I think that what could be happening is that when I get the geography for a post on the front end the enity uses the anotation and sees that the georaphy is a one to one with the post.  The post must look in the geography table and find the geography that has the post in the post_id field.  It find the first one and returns.  This might now be the exact problem because it seem to be working but when I commented out most of the query to get the posts the geography stopped working.
 
-I just need to think about.  Maybe I will create a stack overflow of this.    
+I just need to think about.  Maybe I will create a stack overflow of this. Well I fixed the search.  Now I just need to put the numbers on the analysis page.
+
+I need to remember to only get published geography counts.  How will I do that.  Maybe I can get the ids and then call get from id array.
+
+Actually the coutry count is stupid because all posts have a country!  I am going to merge this to production and then create a copyright.
 
 
 
