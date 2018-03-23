@@ -377,7 +377,7 @@ I need to remember to only get published geography counts.  How will I do that. 
 
 Actually the coutry count is stupid because all posts have a country!  I am going to merge this to production and then create a copyright.
 
-I need to remember to delete the geography when I delete a post.  Also I am not getting the region for Washington dc.  I should also remove the tags.  I will do this later.  I need to work for PAHO.
+I need to remember to delete the geography when I delete a post.  Also I am not getting the region for Washington dc.  I should also remove the tags.  I will do this later.  I need to work for PAHO.  Also the remember me button is not working for paho.
 
 
 
