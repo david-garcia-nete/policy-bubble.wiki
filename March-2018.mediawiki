@@ -428,6 +428,12 @@ I just realized that if I search tags and city that does not exist I will still 
 
 I just realized why I am getting two results when I search for test and DC on PBtest.  It's because if there is just one array it will display the results of that array.  I need to consider the fact that I will need to narrow down this array if one of the id's does not meet the criteria.  How am I going to do that?  Would I ruin previous functionality?  I could take these ids and say hey.  Yes.  I should pass the results of one query to the next in a trickle down effect.   
 
+I think it's good that the algorithm will exclude posts that don't match all the criteria but I hard coded it to include the results if there s one array.  That is great if just one field is searched but if two fields are searched and nothing is found in the other field then the array intersect should be used. 
+
+So I am having a dilemma with finding one array.  Sometimes it's what I want when I search on field and others it's not when I search two fields and one is wrong.  What about when I search tags?  If one tag matches but another does not does it do an intersection?  Well it's going to say the posts have to match all the criteria.  So what I could do is check if the user just entered one search field.  If so I can return the results of that search.  If not I can do the intersection.
+
+ 
+
 
 
 
