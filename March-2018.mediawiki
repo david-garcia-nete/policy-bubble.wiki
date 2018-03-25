@@ -433,6 +433,8 @@ I think it's good that the algorithm will exclude posts that don't match all the
 So I am having a dilemma with finding one array.  Sometimes it's what I want when I search on field and others it's not when I search two fields and one is wrong.  What about when I search tags?  If one tag matches but another does not does it do an intersection?  Well it's going to say the posts have to match all the criteria.  So what I could do is check if the user just entered one search field.  If so I can return the results of that search.  If not I can do the intersection.
 
 I can count the inputs.  If there is one input and one result array then I should send the array.  If there is two inputs and one array I should not.  I should also count the tags because they count too.  I am going to enable remote debugging because I am getting tired of echo die statements.
+
+Well I have tried hard to get the debugger to work with aws and I have gotten it it to work to some extent but I think at this point I should finish the search task with ech
  
 
 
