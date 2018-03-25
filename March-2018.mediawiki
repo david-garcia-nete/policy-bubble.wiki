@@ -438,6 +438,10 @@ Well I have tried hard to get the debugger to work with aws and I have gotten it
 
 No I need to figure out why the code for one input and one result is executing when I put in test and dc on the test server.  By the way.  One of the benefits of working locally is that I don't have to download files before editing them.  OK.  I did the search fix.  
 
+I am trying to think what I should do next on Policy Bubble.  I was thinking I could let the users put in any place they want to and just have the geolocation help them fill in the fields. However I also think it would be good for policy reasons to enforce the general area where the posts are coming from.  Even if the geo location is not 100% accurate it is relevant in the digital world.  Perhaps in deserted areas the nearest tech hub will result but I think ip geolocation is pretty reliable.
+
+Anyway perhaps I should post another article.   
+
 
 
 
