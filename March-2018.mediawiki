@@ -442,6 +442,11 @@ I am trying to think what I should do next on Policy Bubble.  I was thinking I c
 
 Anyway perhaps I should post another article.   
 
+= Data =
+
+I said in my weekly update that I would focus on getting data in to the database by writing quality articles.  I am looking at the PAHO tasks I think that have a pretty good model.  They have a strategic plan and a budget plan.  Perhaps I should create a PB strategic plan that is similar.  I could set measurements, goals, and analysis.  Also I can create the budget plan.  What measurements can I create?  Well this is an opinion site.  I could measure current public opinion.  I could write articles that state what the current public opinion is.  I could also set goals for public opinion.  I could say what public opinion wants.  I could work towards those goals somehow.
+
+Basically what I am trying to say is I should take database experience from work.  Also DAIDS had data. SSS had data.  Why don't I have data?  Where does data come from.  Perhaps I can read a book on collecting data or collecting public opinion data.
 
 
 
