@@ -456,6 +456,10 @@ I noticed that posting about my own issues/problems/successes provides plenty da
 
 As I write more and more articles I think it does make sense to allow users to find all articles published by me.  What I can do is display my user name and my user id on my posts.  Then when someone clicks that it will take them to the blog page and filter for my user.  I also noticed that if I take photos sideways policy bubble cannot fix that.  That would be something I could fix later on.  Also what if I go to the blog page for a user and I want to filter for this user?  Should I add another search field to the search?  I certainly can.  So if they click the user's name then it will filter based on that user.  Also I will add a user search field.
 
+Well the user search might not be important right now.  The thing is that users will be identified by an id.  Maybe I can say 14  David Garcia as my user.  However when you search for this I can say user number.  Also I need to think how the url will appear when a user link is clicked.
+
+By the way I think portrait photos are appearing on the side because of the html tag width.    
+
 
 
  
