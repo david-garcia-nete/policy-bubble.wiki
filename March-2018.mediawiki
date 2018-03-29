@@ -483,6 +483,8 @@ Yes.  I should work on the user settings page next.  I should at least let the u
 Also I should work on making the email look more professional.  policybubble.com@gmail.com just looks stupid.  It's ok if I use that email but that should not be the name of the person.  All my other emails have a real name like Elena Castaneda in the name column.
 
 
+Also I should focus on getting more users and not letting errors display so much info.
+
 
 
 
