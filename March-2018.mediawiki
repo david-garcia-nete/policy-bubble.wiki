@@ -466,6 +466,13 @@ Also to the analysis page I plan to add the distinct country, region, and city c
 
 Also I think the search could have the user id.  That would help with the analysis.  I could have a popular tags by user visualization for example.  However searching by user if is pretty cumbersome.  I should let users create a distinct user name.  However I think that focuses too much on the users than the policies.  It's not user bubble.  It's policy bubble.  These are things I can do in the future.  For now I should do the SEO and the analysis page updates.  However I should do some work for paho because I have done every little. 
 
+This is really a paint making sure that the analysis counts are just for published posts.  However I think it will pay off in the end.  I can say these are for published posts and in the data visualizations I can link to the posts themselves.
+
+For the image alt tags I feel kind of bad for stuffing keywords in.  The SEO article said not to do that.  I think I will revert this just to have integrity in best practices.  Even if it means my images will not show up in image searches.  After all my sight is about polices not photography in and of itself.  Maybe later I will let users name their photos.  Or maybe google will find the images and associate the page title with it already.
+
+
+
+  
 
 
  
