@@ -478,6 +478,8 @@ However I think distinct user names are useful.  However I would like user to be
 
 I think I should filter the user count to those users who have posted.
 
+Yes.  I should work on the user settings page next.  I should at least let the user update their full name.  Also I should allow them to disable or delete their account.  I should also use secure passwords on all of my accounts so I don't get hijacked.  
+
 
 
 
