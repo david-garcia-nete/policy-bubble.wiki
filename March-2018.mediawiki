@@ -458,7 +458,13 @@ As I write more and more articles I think it does make sense to allow users to f
 
 Well the user search might not be important right now.  The thing is that users will be identified by an id.  Maybe I can say 14  David Garcia as my user.  However when you search for this I can say user number.  Also I need to think how the url will appear when a user link is clicked.
 
-By the way I think portrait photos are appearing on the side because of the html tag width.    
+By the way I think portrait photos are appearing on the side because of the html tag width.  I just put a message to say that if it appear sideways they should make it square.  Even the image gallery sample has the problem with these photos.
+
+I have been thinking about SEO.  This guide https://support.google.com/webmasters/answer/7451184?hl=en  says I should put the title in the title tag, the description in the description tag, and also I should give alt image names.  I plan to put the post title in the title tag, the post tags in the description tag.  I also plan to use the tags in the image alt.  Also video and audio.
+
+Also to the analysis page I plan to add the distinct country, region, and city counts as well as the response count.  I still think it is too early to create visualizations but I definitely have the dimensions. 
+
+Also I think the search could have the user id.  That would help with the analysis.  I could have a popular tags by user visualization for example.  However searching by user if is pretty cumbersome.  I should let users create a distinct user name.  However I think that focuses too much on the users than the policies.  It's not user bubble.  It's policy bubble.  These are things I can do in the future.  For now I should do the SEO and the analysis page updates.  However I should do some work for paho because I have done every little. 
 
 
 
