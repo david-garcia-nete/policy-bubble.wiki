@@ -480,6 +480,7 @@ I think I should filter the user count to those users who have posted.
 
 Yes.  I should work on the user settings page next.  I should at least let the user update their full name.  Also I should allow them to disable or delete their account.  I should also use secure passwords on all of my accounts so I don't get hijacked.  
 
+Also I should work on making the email look more professional.  policybubble.com@gmail.com just looks stupid.  It's ok if I use that email but that should not be the name of the person.  All my other emails have a real name like Elena Castaneda in the name column.
 
 
 
