@@ -476,6 +476,8 @@ Now I am thinking maybe I should allow users to update their user name.
 
 However I think distinct user names are useful.  However I would like user to be able to change their user name whenever they want.  Maybe later I will let them choose a distinct url like Facebook does.  However I could say who are the most popular users by region just and display their regular name even if it is not a distinct.  So I should let users change their name.  Or maybe I shouldn't.  It is not very important right now.  I am going to do some work for paho.  
 
+I think I should filter the user count to those users who have posted.
+
 
 
 
