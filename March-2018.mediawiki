@@ -494,7 +494,9 @@ https://stackoverflow.com/questions/25512074/zf2-session-validation-failed-any-i
 
 Hopefully it won't happen again.  As I learn more maybe I can enable the validators again.
 
-I am going to add google analytics and then work on the settings page.  I added google analytics.  Now I am just wondering what I should do about the user settings page I need to allow users to delete their accounts.  
+I am going to add google analytics and then work on the settings page.  I added google analytics.  Now I am just wondering what I should do about the user settings page I need to allow users to delete their accounts. 
+
+Maybe I should make the settings page like a form.  The user can update the fields and there will be validation. 
 
 
 
