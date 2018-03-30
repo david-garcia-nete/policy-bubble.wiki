@@ -487,7 +487,16 @@ Also I should focus on getting more users and not letting errors display so much
 
 I am listening to the SEO book and I have decided that my site would be much more popular if I made it free and tried to sell advertisements through popularity.  I am going to disable the PayPal code but I am not going to delete it.  I might need it later.  Also I keep getting session validation failed messages.  I really need to figure out what is going on with that.  They keep coming and going.  I took screenshots with my phone but I am going to have to debug and research and get to the bottom of this.  
 
-Perhaps it is the http user agent setting I have for the session.  Let me just try to remove this and see if it helps.  I might learn something about sessions.  Also I should add google analytics to PB
+Perhaps it is the http user agent setting I have for the session.  Let me just try to remove this and see if it helps.  I might learn something about sessions.  Also I should add google analytics to PB.
+
+So I commented out the session validators and deleted the sessions files on the server according to this article.
+https://stackoverflow.com/questions/25512074/zf2-session-validation-failed-any-ideeas
+
+Hopefully it won't happen again.  As I learn more maybe I can enable the validators again.
+
+I am going to add google analytics and then work on the settings page.  I added google analytics.  Now I am just wondering what I should do about the user settings page I need to allow users to delete their accounts.  
+
+
 
   
 
