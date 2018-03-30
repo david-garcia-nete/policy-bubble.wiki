@@ -485,11 +485,7 @@ Also I should work on making the email look more professional.  policybubble.com
 
 Also I should focus on getting more users and not letting errors display so much info.
 
-
-
-
-
-
+I am listening to the SEO book and I have decided that my site would be much more popular if I made it free and tried to sell advertisements through popularity.  I am going to disable the PayPal code but I am not going to delete it.  I might need it later.  Also I keep getting session validation failed messages.  I really need to figure out what is going on with that.  They keep coming and going.  I took screenshots with my phone but I am going to have to debug and research and get to the bottom of this.  
 
   
 
