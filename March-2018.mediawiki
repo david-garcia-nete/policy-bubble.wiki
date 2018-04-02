@@ -498,6 +498,17 @@ I am going to add google analytics and then work on the settings page.  I added 
 
 Maybe I should make the settings page like a form.  The user can update the fields and there will be validation. 
 
+= Privacy Policy =
+
+Following the advice of the blogging book I created a privacy policy and disclosure policy and I would like to put them on my site.  However the privacy policy says that user can update their information.  I think I should finish the user settings update branch and then deploy these together.
+
+I have been talking about making the settings page more robust.  I don't think I will do unique user names for now.  I don't want stupid usernames appearing on blog posts.  I think an id is enough and it is more policy like, like a social security number.  I should let them update their full name.
+
+If I let users update their email it will be like registering.  The email will need to be unique and they will need to confirm.  
+
+Also I was thinking of allowing users to disable their account somehow.  How does twitter do this?  Twitter will delete everything in 30 days after deactivation.  
+
+Well I think I should have three separate forms.  Also I think these forms should be in the user module.  The delete account form needs more elaboration:  the user record has a status field but it is not really used.  The settings page in this branch says account status, active, edit.  However that is kind of misleading because the account status is never really used. Maybe I can provide a disable option and a delete option.  If the user says disable then I can provide a universal check that does not show posts for disabled accounts.  Well I should take an incremental approach.  I don't even have any users besides me.  I should just let them update their name.  Actually I am going to skip this.  The site is so small that users can contact me to update their settings.  I am just going to put the privacy policy and disclosure policy now.
 
 
   
