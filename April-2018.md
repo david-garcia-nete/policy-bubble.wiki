@@ -8,7 +8,7 @@ I should start with the most popular tags by region report.  That could be a sim
 
 I need to create a list of reports, viz's and widgets I could create and decide which one to implement.  
 
-I am thinking I should enable paypal again but I should make the subscription yearly.  Also I should make the free level 100 post per year.  Bronze $20 and 200 posts per year.  Silver $30 - 300 posts per year.  Gold $40 - 400 posts per year. That is a little more friendly.  
+I am thinking I should enable paypal again but I should make the subscription yearly.  Also I should make the free level 100 post per year.  Bronze $20 and 200 posts per year.  Silver $30 - 300 posts per year.  Gold $40 - 400 posts per year. That is a little more friendly.  Well we will see.  I don't have any users!  The good news is that I could do this if I wanted to.  
 
 
    
