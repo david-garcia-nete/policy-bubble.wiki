@@ -6,4 +6,9 @@ I was thinking that it is kind of hard to create certain reports when I am the o
 
 I should start with the most popular tags by region report.  That could be a simple table that has the existing regions as rows and the most popular tags in the second column.  I could create a viz that is regions with most tags.  Regions with most posts.  d3 is responsive so there should be no problem as long as the chart is not crazy big.
 
-I need to create a list of reports, viz's and widgets I could create and decide which one to implement.    
+I need to create a list of reports, viz's and widgets I could create and decide which one to implement.  
+
+I am thinking I should enable paypal again but I should make the subscription yearly.  Also I should make the free level 100 post per year.  Bronze $20 and 200 posts per year.  Silver $30 - 300 posts per year.  Gold $40 - 400 posts per year. That is a little more friendly.  
+
+
+   
