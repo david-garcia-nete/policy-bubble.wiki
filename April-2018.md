@@ -12,5 +12,7 @@ I am thinking I should enable paypal again but I should make the subscription ye
 
 I could easily talk to my users and ask them how much they are willing to pay for me to work on it full time.  I could tell them how much I am willing to accept and we could have a deal.  For now money is coming in from my day job.  
 
+Should I put the settings update pages in the user module?  I think I should because I don't want to clutter up the application module.  It is pretty cluttered already and will be more cluttered when I expand the analysis page.
+
 
    
