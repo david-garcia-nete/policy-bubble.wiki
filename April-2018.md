@@ -14,5 +14,7 @@ I could easily talk to my users and ask them how much they are willing to pay fo
 
 Should I put the settings update pages in the user module?  I think I should because I don't want to clutter up the application module.  It is pretty cluttered already and will be more cluttered when I expand the analysis page.
 
+I am also thinking of updating the routes for the settings page.  Actually I will keep the settings pages in the application module but I may create a settings controller and make he settings page route root/settings.
+
 
    
