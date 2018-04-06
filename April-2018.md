@@ -16,5 +16,13 @@ Should I put the settings update pages in the user module?  I think I should bec
 
 I am also thinking of updating the routes for the settings page.  Actually I will keep the settings pages in the application module but I may create a settings controller and make he settings page route root/settings.
 
+I have a clear plan.  I need to implement it now.  I just plan to do one field update each day because I have a lot of PAHO work.  Why does the user have to type the password twice when they register?  Honestly as long as they have the email their account will be activated and they even change their password.  
+
+I really think I should enable the membership again just to prevent spam.  What what level do I think that spam may be created?  I think that anyone that posts more than once a day is spamming.  However I really need to see how users react when it is free!  Right now one one uses the site and it is free. haha
+
+
+
+
+
 
    
