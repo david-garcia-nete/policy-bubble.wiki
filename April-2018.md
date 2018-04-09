@@ -56,6 +56,11 @@ This looks like a great article.  It would have the added benefit of having an e
 
 However is this really necessary?  I mean if I send a confirmation email and someone intercepts it and clicks the link I mean they still won't have that user's email.  The point is just to make sure people don't register with other people's email.  What about the password reset.  You still need to know the old password to reset the password.  What about the email reset.  You still need to have the email to reset the email.  I mean is someone resets their email they are going to check their email immediately.  I should work on this if I feel like it.  It's a good thing I noticed that email is not encrypted however now that I finished the settings page I will like I need to do other things like update the about page photos so I will come back to this if I feel like it.  
 
+Well I updated the images.  Now I am thinking I should do the email think because the images look pretty crappy.  Maybe it's because I know something is lacking.  Well also I need to do stuff for PAHO.  Also I would kike to use apache cordova.  However I should fix this security whole before anything else.  However users will not know.  I think this is a nonfunctional test.  There is no reason I cannot begin the functional testing.  There are a lot of non functional things I would change.  However if I am going to solicit users I can't say well it's not completely secure.  They will loose their trust in me.  If it really not secure?  Well if sniffers intercept the messages they could activate an email that the user does not have.  If someone sees their email has been used then trust will be lost in the site.  
+
+https://easyengine.io/tutorials/linux/ubuntu-postfix-gmail-smtp/
+
+I think this is the one I used.  Well I really don't feel like doing this right now.  I am going to do this later.
 
 
 
