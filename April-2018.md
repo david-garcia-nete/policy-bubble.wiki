@@ -32,7 +32,13 @@ I have run into a bit of a problem.  Once they confirm their email how am I goin
 
 I finished all the code to reset the user email.  I just need to test.  I will do that tomorrow because it is late.
 
-This morning I just want to test the change email function to see if it is working.    
+This morning I just want to test the change email function to see if it is working.   
+
+Everything worked except one minor thing.  The nav amanger gets the user email from the auth adapter.  It fails because it says there is not user with email when the nav manager tries to get the user record for the old email that was put into the auth adapter.  Perhaps I can just update the email in the auth adapter.  
+
+What should I do?  Should I log the user out?  I can say please log in with new email.  However it is kind of lame to ask users to do things that the computer can do.  Why don't I just log out. Then log in.  
+
+It looks like I need the user's password if I am going to log the user back in again.  Well for now the user will have to log back in their self.  Maybe later I can alter the code to use their current password.  I am going to commit this and move on. 
 
 = Secure Email =
 
