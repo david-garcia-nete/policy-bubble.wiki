@@ -70,6 +70,8 @@ You know what I am going to stick with gmail for now.  It's kind of cool.
 
 = Apache Cordova =
 
+https://auth0.com/blog/converting-your-web-app-to-mobile/
+
 
 
 
