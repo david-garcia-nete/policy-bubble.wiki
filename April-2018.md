@@ -72,6 +72,8 @@ You know what I am going to stick with gmail for now.  It's kind of cool.
 
 https://auth0.com/blog/converting-your-web-app-to-mobile/
 
+I am not going to work on this now.  This is a big step and I need to take care of a bunch of things for PAHO.
+
 
 
 
