@@ -32,6 +32,13 @@ I have run into a bit of a problem.  Once they confirm their email how am I goin
 
 I finished all the code to reset the user email.  I just need to test.  I will do that tomorrow because it is late.  
 
+= Secure Email =
+
+It has become apparent that I will need encrypted email. If users can reset their passwords and email using a link sent via email then this message could be sniffed and sent back by an attacker if the message is not encrypted.  
+
+https://www.upcloud.com/support/secure-postfix-using-lets-encrypt/
+
+This looks like a great article.  It would have the added benefit of having an email @policybubble.com.  I will do this after I finish and merge the settings branch and before I ask Megan to test with her friends.  Also I need to find out how I am currently sending email and disable that.   
 
 
 
