@@ -66,6 +66,11 @@ Well I really screwed up the test server trying to get it to send email with @po
 
 Now I also want to say that email through gmail is secure.  The article above uses TLS.  Now I just need to wait a little while to set https on the new test server because I tried more than 5 times in an hour.
 
+You know what I am going to stick with gmail for now.  It's kind of cool.
+
+= Apache Cordova =
+
+
 
 
 
