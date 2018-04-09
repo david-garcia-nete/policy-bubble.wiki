@@ -48,6 +48,8 @@ https://www.upcloud.com/support/secure-postfix-using-lets-encrypt/
 
 This looks like a great article.  It would have the added benefit of having an email @policybubble.com.  I will do this after I finish and merge the settings branch and before I ask Megan to test with her friends.  Also I need to find out how I am currently sending email and disable that.   
 
+I need to make sure that if I don't delete the users transactions I should not use this info against the privacy policy.  I would get in trouble like facebook did.  For now I am just going to leave it but I don't think it violates the policy.  Just a note.  
+
 
 
 
