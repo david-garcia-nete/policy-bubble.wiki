@@ -22,6 +22,16 @@ I really think I should enable the membership again just to prevent spam.  What 
 
 Now I need to do the edit email address function.
 
+I am getting confused between all the methods with confirm registration and confirm password reset.  They are different.  Which ones should I copy and alter?  Well what are the steps I need to do?
+
+When submitting the form I need to check if the email exists.  If it does I will say the email exists.  If not I will say email confirmation sent.  When they check their email it will have a link.  When they click the link it will verify that this is their link and if it is it will update the email.  If not it will say invalid link.  That's it.  So just look and the registration and password reset functions and decide which ones are best to achieve this.
+
+hmm  It seems I am following more the route to reset the email towards the end of the use case.  There are a lot of functions in the user module.  Should I put the email reset functions there as well.  Basically I don't need a settings manager.  I think I should.  Well if the UserController is calling then I should.  However I can also use the settings controller.  Yes.  I am going to move the set email function to the settings controller.  
+
+I have run into a bit of a problem.  Once they confirm their email how am I going to send the email?  Perhaps I can put it into the link.  I really think I should store the new email in the user record.  That way the user can't enter someones email in the url query and block a valid user by changing their email to that user.  
+
+
+
 
 
 
