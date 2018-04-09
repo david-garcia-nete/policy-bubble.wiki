@@ -54,6 +54,7 @@ https://www.upcloud.com/support/secure-postfix-using-lets-encrypt/
 
 This looks like a great article.  It would have the added benefit of having an email @policybubble.com.  I will do this after I finish and merge the settings branch and before I ask Megan to test with her friends.  Also I need to find out how I am currently sending email and disable that.   
 
+However is this really necessary?  I mean if I send a confirmation email and someone intercepts it and clicks the link I mean they still won't have that user's email.  The point is just to make sure people don't register with other people's email.  What about the password reset.  You still need to know the old password to reset the password.  What about the email reset.  You still need to have the email to reset the email.  I mean is someone resets their email they are going to check their email immediately.  I should work on this if I feel like it.  It's a good thing I noticed that email is not encrypted however now that I finished the settings page I will like I need to do other things like update the about page photos so I will come back to this if I feel like it.  
 
 
 
