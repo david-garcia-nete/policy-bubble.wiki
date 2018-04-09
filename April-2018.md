@@ -30,6 +30,8 @@ hmm  It seems I am following more the route to reset the email towards the end o
 
 I have run into a bit of a problem.  Once they confirm their email how am I going to send the email?  Perhaps I can put it into the link.  I really think I should store the new email in the user record.  That way the user can't enter someones email in the url query and block a valid user by changing their email to that user.  
 
+I finished all the code to reset the user email.  I just need to test.  I will do that tomorrow because it is late.  
+
 
 
 
