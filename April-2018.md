@@ -40,6 +40,12 @@ What should I do?  Should I log the user out?  I can say please log in with new 
 
 It looks like I need the user's password if I am going to log the user back in again.  Well for now the user will have to log back in their self.  Maybe later I can alter the code to use their current password.  I am going to commit this and move on. 
 
+I need to make sure that if I don't delete the users transactions I should not use this info against the privacy policy.  I would get in trouble like Facebook did.  For now I am just going to leave it but I don't think it violates the policy.  Just a note.  
+
+I am trying to think what I should tell the user.  I don't want to say one thing and do something else.  I need to tell them what the algorithm does. I need to say something like.  All of your posts will be set to draft status.  Or I should just say all of your posts will be deleted.  This is just a temp function.  I will update it later. So I am going to say all of your posts will be deleted.  I won't mention the other stuff now because I have a lot of work to do for PAHO.  I will come back to this later though.  I just want to provide basic functionality for a user to shut down their account.  
+
+Done
+
 = Secure Email =
 
 It has become apparent that I will need encrypted email. If users can reset their passwords and email using a link sent via email then this message could be sniffed and sent back by an attacker if the message is not encrypted.  
@@ -48,7 +54,6 @@ https://www.upcloud.com/support/secure-postfix-using-lets-encrypt/
 
 This looks like a great article.  It would have the added benefit of having an email @policybubble.com.  I will do this after I finish and merge the settings branch and before I ask Megan to test with her friends.  Also I need to find out how I am currently sending email and disable that.   
 
-I need to make sure that if I don't delete the users transactions I should not use this info against the privacy policy.  I would get in trouble like facebook did.  For now I am just going to leave it but I don't think it violates the policy.  Just a note.  
 
 
 
