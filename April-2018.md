@@ -62,6 +62,12 @@ https://easyengine.io/tutorials/linux/ubuntu-postfix-gmail-smtp/
 
 I think this is the one I used.  Well I really don't feel like doing this right now.  I am going to do this later.
 
+Well I really screwed up the test server trying to get it to send email with @policybubble.com but it would still be policybubble.com@policybubble.com  That looks even more stupid.  In the future I really need something like mail@policybubble.com.  However I should be fine.  I don't have that many users right now.  Maybe I will do this later.  I may bork the test sever again but I should create a snapshot this time.
+
+Now I also want to say that email through gmail is secure.  The article above uses TLS.  Now I just need to wait a little while to set https on the new test server because I tried more than 5 times in an hour.
+
+
+
 
 
 
