@@ -74,6 +74,8 @@ https://auth0.com/blog/converting-your-web-app-to-mobile/
 
 I am not going to work on this now.  This is a big step and I need to take care of a bunch of things for PAHO.
 
+I think I should take a lesson from Mark Zuckerburgs successful facemash.  He gathered info on other people and put it into his platform.  He also had business logic to interact with this data.  So I need to put data into my system and allow users to interact with that data.  Perhaps I can gather information from similar blogs and post it mine.  I can say hey.  This is great.  However I cannot steal their media.  User have to consent to giving media.  I can approach them and say if you give me your media I will provide you with an interaction platform.  So I need to find entities that have media but don't have interaction.  Basically I need to do a jobs search.  I need to find people that need what I have.  
+
 
 
 
