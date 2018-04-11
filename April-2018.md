@@ -81,6 +81,7 @@ I am just thinking about a few feature I could add next.  I could put the site i
 
 There could be a button that says write a review.  Really I could have a review system just like amazon.  They could select the stars.  Think this would be simple but right now I need to decide what is most important.  Should I add view counts?  Thumbs up/down?  Comments?  Stars/bubbles?  A mix of these such as stars/comments?  I already allow users to posts posts as responses to other posts.  Is this a good strategy?  Perhaps I can ask users what they think would be most useful.  However I think the most basics would be page views,  thumbs up/down.  However this is not the time.  I am going to do some work for paho.
 
+I am watching these testimonies of Mark Zuckerberg in congress and I am thinking I should run for office.  Steve Scalise has a degree in computer science and is a rep.  Also if I run I can get feedback from constituents on my site.  Also I could hire computer science people to run the site.  Or perhaps I could go to reps and propose this site to them.  Or I could just get in this area.  I should find my rep and work for him.  
 
 
 
