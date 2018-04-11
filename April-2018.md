@@ -83,6 +83,8 @@ There could be a button that says write a review.  Really I could have a review 
 
 I am watching these testimonies of Mark Zuckerberg in congress and I am thinking I should run for office.  Steve Scalise has a degree in computer science and is a rep.  Also if I run I can get feedback from constituents on my site.  Also I could hire computer science people to run the site.  Or perhaps I could go to reps and propose this site to them.  Or I could just get in this area.  I should find my rep and work for him.  
 
+Looking at the facebook history I see that it is a directory.  Policy bubble is not a directory.  If people want to find info on a policy wikipedia would be better. 
+
 
 
 
