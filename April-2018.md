@@ -85,7 +85,7 @@ I am watching these testimonies of Mark Zuckerberg in congress and I am thinking
 
 Looking at the facebook history I see that it is a directory.  Policy bubble is not a directory.  If people want to find info on a policy wikipedia would be better. 
 
-I am watching these hearings and I am seeing there is growing need to stop bad actors on the internet and content review.  Perhaps I can build a tool for content review.  
+I am watching these hearings and I am seeing there is growing need to stop bad actors on the internet and content review.  Perhaps I can build a tool for content review.  Until then I could just blog about it.  
 
 
 
