@@ -77,6 +77,10 @@ I am not going to work on this now.  This is a big step and I need to take care 
 I think I should take a lesson from Mark Zuckerburgs successful facemash.  He gathered info on other people and put it into his platform.  He also had business logic to interact with this data.  So I need to put data into my system and allow users to interact with that data.  Perhaps I can gather information from similar blogs and post it mine.  I can say hey.  This is great.  However I cannot steal their media.  User have to consent to giving media.  I can approach them and say if you give me your media I will provide you with an interaction platform.  So I need to find entities that have media but don't have interaction.  Basically I need to do a jobs search.  I need to find people that need what I have.  
 
 
+I am just thinking about a few feature I could add next.  I could put the site in Spanish.  However I have been thinking of adding some sort of voting/rating/review system like youtube or amazon has.  My original plan for policy bubble was that the best policies could bubble to the top.  Perhaps instead of stars I could have bubbles.  OOOOO  and the user could select how many bubbles they want to give.  Also I could say how many views the page has.  I could give comments in addition to responses.  I need to take it one step at a time.  
+
+There could be a button that says write a review.  Really I could have a review system just like amazon.  They could select the stars.  Think this would be simple but right now I need to decide what is most important.  Should I add view counts?  Thumbs up/down?  Comments?  Stars/bubbles?  A mix of these such as stars/comments?  I already allow users to posts posts as responses to other posts.  Is this a good strategy?  Perhaps I can ask users what they think would be most useful.  However I think the most basics would be page views,  thumbs up/down.  However this is not the time.  I am going to do some work for paho.
+
 
 
 
