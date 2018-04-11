@@ -87,6 +87,12 @@ Looking at the facebook history I see that it is a directory.  Policy bubble is 
 
 I am watching these hearings and I am seeing there is growing need to stop bad actors on the internet and content review.  Perhaps I can build a tool for content review.  Until then I could just blog about it.  
 
+I really need to take a look at this site and see how local politics works.
+
+http://mgaleg.maryland.gov/webmga/frm1st.aspx?tab=home
+
+I need to find all the info I can about my reps from the world, country, state, city, and neighborhood level and see if what they are doing is what they should be doing and post this on policy bubble.  The beauty of this is I can build any app I wish there to help with this.  This would really improve policy.
+
 
 
 
