@@ -93,6 +93,12 @@ http://mgaleg.maryland.gov/webmga/frm1st.aspx?tab=home
 
 I need to find all the info I can about my reps from the world, country, state, city, and neighborhood level and see if what they are doing is what they should be doing and post this on policy bubble.  The beauty of this is I can build any app I wish there to help with this.  This would really improve policy.
 
+= Spanish =
+
+https://www.youtube.com/watch?v=-RuqVDdC1cI
+
+
+
 
 
 
