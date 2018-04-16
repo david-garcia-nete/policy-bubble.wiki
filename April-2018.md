@@ -115,6 +115,10 @@ https://stackoverflow.com/questions/42647039/set-language-from-menu
 
 I need to disable full error messages in production.  
 
+Well I finished the language selector so now I just need to finish translating all the strings. I did try the route translation and it only works for segment routes.  I'm not sure if it is a good idea to change my literal routs to segment routes but it may not hurt.  After all contactus and contactarnos are two different pages.  
+
+Now I am getting a problem with pushing to git hub.  Perhaps it is an error on their part.  Ah.  It is working now. So I am going to translate all the routes as well. 
+
 
 
 
