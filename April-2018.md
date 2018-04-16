@@ -119,6 +119,8 @@ Well I finished the language selector so now I just need to finish translating a
 
 Now I am getting a problem with pushing to git hub.  Perhaps it is an error on their part.  Ah.  It is working now. So I am going to translate all the routes as well. 
 
+I just need to do the translations now. I can even change some wording in English if I want to.  For example instead of blog and can say news.  What a sigh of relief.  Now it's a new site! Instead of posts I can say article!  This will help the site to evolve a bit.  I look forward to it.  
+
 
 
 
