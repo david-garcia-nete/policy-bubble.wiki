@@ -103,7 +103,17 @@ I will probably use the method in the link above.  I will need to update the pri
 
 https://stackoverflow.com/questions/24956272/zend-framework-2-how-to-make-a-language-switcher
 
-This is a good one too.  Actually I like this more because I don't have to use cookies.  Well maybe the session cookie is a cookie.  I think I should update the privacy policy to say I use cookies.  
+This is a good one too.  Actually I like this more because I don't have to use cookies.  Well maybe the session cookie is a cookie.  I think I should update the privacy policy to say I use cookies. 
+
+https://codeutopia.net/blog/2007/11/22/localize-your-site-in-3-easy-steps/
+
+This is a good one too.  Actually I don't know what is the best way.   Can I use the session if the user is not logged in?  I think creating a cookie is better because these users won't have a session if they are logged in.  
+
+I think I should not get too worried about the details.  I should just do the simplest one first.   This one is the most recent so I will do it.
+
+https://stackoverflow.com/questions/42647039/set-language-from-menu
+
+
 
 
 
