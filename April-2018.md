@@ -101,6 +101,10 @@ https://stackoverflow.com/questions/42647039/set-language-from-menu
 
 I will probably use the method in the link above.  I will need to update the privacy policy to say we are using cookies.  Anyway This is good because I can put a language drop down in the top menu.  Probably on the right side.  That way users can switch the language at any time.  So I am going to finish translating the site and switching between languages in the config file.  Then I will implement this.  Or maybe I can implement it first.  That way I can use it for testing.  
 
+https://stackoverflow.com/questions/24956272/zend-framework-2-how-to-make-a-language-switcher
+
+This is a good one too.  Actually I like this more because I don't have to use cookies.  Well maybe the session cookie is a cookie.  I think I should update the privacy policy to say I use cookies.  
+
 
 
 
