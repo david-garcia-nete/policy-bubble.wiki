@@ -97,6 +97,12 @@ I need to find all the info I can about my reps from the world, country, state, 
 
 https://www.youtube.com/watch?v=-RuqVDdC1cI
 
+https://stackoverflow.com/questions/42647039/set-language-from-menu
+
+I will probably use the method in the link above.  I will need to update the privacy policy to say we are using cookies.  Anyway This is good because I can put a language drop down in the top menu.  Probably on the right side.  That way users can switch the language at any time.  So I am going to finish translating the site and switching between languages in the config file.  Then I will implement this.  Or maybe I can implement it first.  That way I can use it for testing.  
+
+
+
 
 
 
