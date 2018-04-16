@@ -113,6 +113,7 @@ I think I should not get too worried about the details.  I should just do the si
 
 https://stackoverflow.com/questions/42647039/set-language-from-menu
 
+I need to disable full error messages in production.  
 
 
 
