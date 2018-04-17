@@ -121,6 +121,8 @@ Now I am getting a problem with pushing to git hub.  Perhaps it is an error on t
 
 I just need to do the translations now. I can even change some wording in English if I want to.  For example instead of blog and can say news.  What a sigh of relief.  Now it's a new site! Instead of posts I can say article!  This will help the site to evolve a bit.  I look forward to it.  
 
+I decided to get rid of the world image because it look terrible on the mobile phone.  Also I put the selector on the right side for the desktop version.  Also the cookie does not work on mobile.  Well I tried the detect from browser thing but it didn't work.  I think I will just let them set the language until they create an account they can set it permanently.  There are many ways to do this but I am not going to fret.  I am going to keep going and translate the strings.  
+
 
 
 
