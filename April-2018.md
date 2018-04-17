@@ -127,6 +127,8 @@ So what I can do is when the user logs in I can put their user language setting 
 
 Also it would not be a bad idea to check if the user is logged and and not display the home page language drop down if they are.  Also is they are not logged in I can get their ip and use geolocation to find their country.  Then I can set the language based on that.  That way people from El Salvador won’t be greeted in English when they first go to the site.
 
+Also I need to add validators to the post status fields.
+
 
 
 
