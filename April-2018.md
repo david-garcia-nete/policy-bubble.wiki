@@ -125,6 +125,8 @@ I decided to get rid of the world image because it look terrible on the mobile p
 
 So what I can do is when the user logs in I can put their user language setting in the session.  That way the database will only be called once and it will last as long as the user is logged in.  Also I can do it if the user sets their language for the first time.  Then in the bootstrap I can check for the cookie and if the cookie doesn't exists I can check for the session variable.  If the session variable doesn't exist then I can do the default.  This articles shows how to store the language in the session.
 
+Also it would not be a bad idea to check if the user is logged and and not display the home page language drop down if they are.  Also is they are not logged in I can get their ip and use geolocation to find their country.  Then I can set the language based on that.  That way people from El Salvador won’t be greeted in English when they first go to the site.
+
 
 
 
