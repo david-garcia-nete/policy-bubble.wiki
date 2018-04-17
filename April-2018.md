@@ -129,6 +129,9 @@ Also it would not be a bad idea to check if the user is logged and and not displ
 
 Also I need to add validators to the post status fields.
 
+I am starting to get confused with my code.  Well I just need to clear out one variable if the user is not logged in.  However after I sign in the language may be still set to the signed out language.  I need to be sure to empty this as well.
+
+Well everything seems to be working but if I sign in I have to refresh the page to see my saved language.  OK.  Everything is working now.  The only thing is that I would still like to use geo location to set the default fallback language.  
 
 
 
