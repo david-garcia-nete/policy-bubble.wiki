@@ -133,6 +133,16 @@ I am starting to get confused with my code.  Well I just need to clear out one v
 
 Well everything seems to be working but if I sign in I have to refresh the page to see my saved language.  OK.  Everything is working now.  The only thing is that I would still like to use geo location to set the default fallback language.  
 
+Now I need to 
+
+http://www.geoplugin.com/webservices/php
+
+https://www.science.co.il/language/Locale-codes.php
+
+https://dev.maxmind.com/geoip/legacy/codes/iso3166/
+
+use the geopluin in the bootstrap if the user settings are not set.  I can create another cookie so the geoplugin is only used once.  I can get the country code and then use an array I create using the links above to set the language.  If course I will still have english as the ultimate fall back but this will help when people from el salvador try to use the app.
+
 
 
 
