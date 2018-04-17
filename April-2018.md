@@ -123,7 +123,9 @@ I just need to do the translations now. I can even change some wording in Englis
 
 I decided to get rid of the world image because it look terrible on the mobile phone.  Also I put the selector on the right side for the desktop version.  Also the cookie does not work on mobile.  Well I tried the detect from browser thing but it didn't work.  I think I will just let them set the language until they create an account they can set it permanently.  There are many ways to do this but I am not going to fret.  I am going to keep going and translate the strings. 
 
-So what I can do is when the user logs in I can put their user language setting in the session.  That way the database will only be called once and it will last as long as the user is logged in.  Also I can do it if the user sets their language for the first time.  Then in the bootstrap I can check for the cookie and if the cookie doesn't exists I can check for the session variable.  If the session variable doesn't exist then I can do the default.  
+So what I can do is when the user logs in I can put their user language setting in the session.  That way the database will only be called once and it will last as long as the user is logged in.  Also I can do it if the user sets their language for the first time.  Then in the bootstrap I can check for the cookie and if the cookie doesn't exists I can check for the session variable.  If the session variable doesn't exist then I can do the default.  This articles shows how to store the language in the session.
+
+
 
 
 
