@@ -141,7 +141,11 @@ https://www.science.co.il/language/Locale-codes.php
 
 https://dev.maxmind.com/geoip/legacy/codes/iso3166/
 
-use the geopluin in the bootstrap if the user settings are not set.  I can create another cookie so the geoplugin is only used once.  I can get the country code and then use an array I create using the links above to set the language.  If course I will still have english as the ultimate fall back but this will help when people from el salvador try to use the app.
+Use the geopluin in the bootstrap if the user settings are not set.  I can create another cookie so the geoplugin is only used once.  I can get the country code and then use an array I create using the links above to set the language.  Of course I will still have english as the ultimate fall back but this will help when people from el salvador try to use the app.
+
+The module.php file is getting pretty big.  I might want to put this code into a translation manager in the future.
+
+Well I did just that and it is working.  Now I need to just create the country to language array and to the lookup and set the cookie.  I am almost done but I am going to go home now.
 
 
 
