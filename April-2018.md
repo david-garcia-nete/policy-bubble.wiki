@@ -153,6 +153,29 @@ Until then I should refactor the code the best I can.
 
 Great!!!!  I finished the language preference logic including geo location and select lists whether signed in or not.  Now I just need to translate the view and grow the country list for Spanish and English countries.    
 
+Now I am going to create the list of Spanish country codes.
+
+Argentina
+Bolivia
+Chile
+Colombia
+Costa Rica
+Cuba
+Dominican Republic
+Ecuador
+El Salvador
+Equatorial Guinea
+Guatemala
+Honduras
+Mexico
+Nicaragua
+Panama
+Paraguay
+Peru
+Spain
+Uruguay
+Venezuela
+
 
 
 
