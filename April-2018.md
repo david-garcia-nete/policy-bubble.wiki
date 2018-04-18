@@ -147,6 +147,8 @@ The module.php file is getting pretty big.  I might want to put this code into a
 
 Well I did just that and it is working.  Now I need to just create the country to language array and to the lookup and set the cookie.  I am almost done but I am going to go home now.
 
+Well I got the geolocation language fallback to work but the select list was not showing the same language so I put the code in the index controller as well.  It is not the neatest thing but it works.  Maybe in the future I will understand it better and I can put the code in one place.  Perhaps just the index controller.  
+
 
 
 
