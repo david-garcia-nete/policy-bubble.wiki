@@ -149,6 +149,10 @@ Well I did just that and it is working.  Now I need to just create the country t
 
 Well I got the geolocation language fallback to work but the select list was not showing the same language so I put the code in the index controller as well.  It is not the neatest thing but it works.  Maybe in the future I will understand it better and I can put the code in one place.  Perhaps just the index controller.  
 
+Until then I should update the code the best I can.
+
+
+
 
 
 
