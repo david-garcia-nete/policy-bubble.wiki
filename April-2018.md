@@ -182,6 +182,9 @@ I am having trouble getting the translator to the nav manager by any means possi
 
 I think I should create a stack overflow for this.  As I recreate the problem with an example I will probably find a solution.  If I cannot then someone else will. 
 
+Should I translate the admin pages?  Not yet.  I can do that when I have my first Spanish admin.  On the other hand it would be useful to have it ready.  What if it is my company policy that all admin must speak English?  Pretty much that's how it is so unless that changes I don't need to translate the admin pages. However I may do it for completeness.  I am also thinking about the membership pages.  Since those have been decommissioned I will not worry about them.  
+
+Also it would be weird to see menu items half spanish and half english. 
 
 
 
