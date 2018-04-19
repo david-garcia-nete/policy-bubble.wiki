@@ -186,6 +186,8 @@ Should I translate the admin pages?  Not yet.  I can do that when I have my firs
 
 Also it would be weird to see menu items half spanish and half english. Maybe I will just translate the admin menu.  Nothing more.  If I feel like doing the pages I can.  I can do them last if I want. 
 
+It looks like there is a problem translating long strings.  What if I put them on one line?  Yes that works.
+
 
 
 
