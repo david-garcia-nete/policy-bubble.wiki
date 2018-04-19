@@ -180,6 +180,8 @@ I need to get the translator into the nav manager.  I am trying to do this by us
 
 I am having trouble getting the translator to the nav manager by any means possible.  This is tough but I should work for PAHO.  I will come back to this later.
 
+I think I should create a stack overflow for this.  As I recreate the problem with an example I will probably find a solution.  If I cannot then someone else will. 
+
 
 
 
