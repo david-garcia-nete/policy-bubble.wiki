@@ -176,6 +176,10 @@ Spain
 Uruguay
 Venezuela
 
+I need to get the translator into the nav manager.  I am trying to do this by using the configuration I already have rather than duplicating it but I think duplicating it might be ok.  Let me try.
+
+I am having trouble getting the translator to the nav manager by any means possible.  This is tough but I should work for PAHO.  I will come back to this later.
+
 
 
 
