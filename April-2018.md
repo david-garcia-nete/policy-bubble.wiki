@@ -190,6 +190,7 @@ It looks like there is a problem translating long strings.  What if I put them o
 
 Perhaps I should put the translate form in the layout if the user is not logged in.  That way if they are on the about page they could see the translator. I think that is a bit of overkill though.  The settings options are not not on every page for a reason.  It would be annoying.  Same with the logged out translator.  After the routes change when the language is change thus taking you to another page.  It is very confusing.  In fact the about page cannot be found if you are in Spanish mode.   That is if you put the url into address bar.  I am going to go home now. 
 
+Also I should remove the american phone validator from the feedback form.
 
 
 
