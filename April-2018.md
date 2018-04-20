@@ -196,6 +196,8 @@ I fixed some issues with the contact form.  I should clean it up later but now i
 
 I'm not sure if I should do translate the contact form or the privacy policy next.  Well with the contact form there are going to be some surprises.  Since I am busy at PAHO I thinkg I should do the stuff that is not going to stress me out first.  Also it would be cool to see those polices in Spanish.  Then I can do the contact form.  On the other hand I do like to get the difficult stuff out of the way.  I like to solve problems.  Why don't I do the contact form so I have enough room in the translation file to experiment.  Then I can go to the big stuff.  Well there are going to be more and more surprises in the blog page and the other dynamic pages.  I should do the non dynamic stuff and then do all the dynamic stuff together.    
 
+I was just thinking that https://policybubble.com/privacypolicy will not provide the privacy policy in Mexico.  I think that is ok. It is better than https://policybubble.com/privacypolicy/es.  However I may consider this in the future.  It is not a big deal right now.
+
 
 
 
