@@ -192,6 +192,8 @@ Perhaps I should put the translate form in the layout if the user is not logged 
 
 Also I should remove the american phone validator from the feedback form.
 
+I fixed some issues with the contact form.  I should clean it up later but now it is working.
+
 
 
 
