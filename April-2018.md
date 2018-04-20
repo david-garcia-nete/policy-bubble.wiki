@@ -194,6 +194,8 @@ Also I should remove the american phone validator from the feedback form.
 
 I fixed some issues with the contact form.  I should clean it up later but now it is working.
 
+I'm not sure if I should do translate the contact form or the privacy policy next.  Well with the contact form there are going to be some surprises.  Since I am busy at PAHO I thinkg I should do the stuff that is not going to stress me out first.  Also it would be cool to see those polices in Spanish.  Then I can do the contact form.  On the other hand I do like to get the difficult stuff out of the way.  I like to solve problems.  Why don't I do the contact form so I have enough room in the translation file to experiment.  Then I can go to the big stuff.  Well there are going to be more and more surprises in the blog page and the other dynamic pages.  I should do the non dynamic stuff and then do all the dynamic stuff together.    
+
 
 
 
