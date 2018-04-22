@@ -222,7 +222,27 @@ I really should put policies in the site.  In Public Policy o101 we got policy d
 
 For example if I put all the info I know about climate change in one blog post, talk about it etc.  I could challenge other groups to say what they know.  Then we can analyze our input.  
 
-I think for the very least I need to interview people.  Lots of people.  Get their input and provide conclusions.  These conclusions can appear on the analysis page.  They don't have to be data visualizations. I really need to wait and see what will happen.      
+I think for the very least I need to interview people.  Lots of people.  Get their input and provide conclusions.  These conclusions can appear on the analysis page.  They don't have to be data visualizations. I really need to wait and see what will happen.  
+
+OK.  I am going to fix these to change the language immediately. Well I put  $this->sessionContainer->Language = $data['language']; in the settings controller but when I save it says 
+
+A 404 error occurred
+Page not found.
+The requested URL could not be matched by routing.
+
+No Exception available
+
+I already knew there were issues with going to an English route when in Spanish mode but that was though the address bar.  I thought that when return $this->redirect()->toRoute('settings'); was executed it would translate it.  I suppose when the bootstrap checks for the session variable it sets the translator this this variable.  Does this happen before or after routing.  It's true that the difference between on bootstrap and on dispatch is significant.   onboostrap happens before routing.  On dispatch happens after.  So I should just add an on dispatch method.  
+
+What I can do is translate the route and then dispatch.  
+
+I decided to put the commented out markup for the membership page into the manager because I don't want people to think I am going to charge them if I am not. 
+
+Well I may have some code redundancy.  I don't think I need to use the nav manager to interface with the session Language anymore.  However I wonder how the app knows my language when I log in? I set it in the auth adapter.
+
+So now that everything is working I think I can remove redundant code.  I am just going to leave it how it is though.  I need to think more about why I have what I have.  I just got it working.  I am going to wait before I make it the most efficient code. It needs to be very clear to me what I am doing.
+
+Now I am going to translate the analysis page.  This one will be an easy one to translate.         
 
 
 
