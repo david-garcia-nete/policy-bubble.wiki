@@ -200,6 +200,8 @@ I was just thinking that https://policybubble.com/privacypolicy will not provide
 
 I finish translating the terms of service.  That was a big one!  The rest should be a little more piecemeal.  Anyway I noticed that after I log in and change the language I need to refresh before the language takes effect.  It is really late and I am not going to worry about this too much now but I should definitely take a look at it later.  
 
+I need to set the Language variable in the session container in the settings language action after updae as well as set it to null on logout.  I do this in the nav manager but I need to do it right when it happens.  I wonder what will happen if I remove the functionality from the nav manager.  If it happens right when the event occurs then I might not need it.  I will do this tomorrow.  It will be simple to include the session container in the factories.  
+
 
 
 
