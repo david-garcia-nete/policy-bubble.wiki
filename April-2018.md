@@ -198,6 +198,7 @@ I'm not sure if I should do translate the contact form or the privacy policy nex
 
 I was just thinking that https://policybubble.com/privacypolicy will not provide the privacy policy in Mexico.  I think that is ok. It is better than https://policybubble.com/privacypolicy/es.  However I may consider this in the future.  It is not a big deal right now.
 
+I finish translating the terms of service.  That was a big one!  The rest should be a little more piecemeal.  Anyway I noticed that after I log in and change the language I need to refresh before the language takes effect.  It is really late and I am not going to worry about this too much now but I should definitely take a look at it later.  
 
 
 
