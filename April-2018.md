@@ -202,6 +202,22 @@ I finish translating the terms of service.  That was a big one!  The rest should
 
 I need to set the Language variable in the session container in the settings language action after updae as well as set it to null on logout.  I do this in the nav manager but I need to do it right when it happens.  I wonder what will happen if I remove the functionality from the nav manager.  If it happens right when the event occurs then I might not need it.  I will do this tomorrow.  It will be simple to include the session container in the factories.  
 
+https://www.youtube.com/watch?v=cUNX3azkZyk
+
+Look at the sophistication of the early version of facebook.  I mean there are a lot more fields to fill in than policy bubbles has.  Also the logic of the site is quite different.  I have good stuff but I need it to be addictive.  I need to people to run back.  If I went on the news I would want people to see something similar.
+
+Algorithm:  People need to create policies.  I needs to be like amazon creates products and facebooks creates profiles.  Also the way that people interact.  Pages need to link together in a meaningful way.
+
+Fields:  People will need to be able to describe the policies well.  Amazon products and facebook profiles have many fields to describe.  I need to look up the attributes a of policy.   
+
+However the fact that it took me over a decade to learn how to make a web site like this really speaks to the slowness of education in williamsburg VA.  I think my site can help poor people pring attention to their city.  I should not worry.  I need people to test the site.  I'm sure zuckerburg had a circle to give him influence.  The Winklevoss twins came up with the idea for facebook and zuckerburg stole it.  Really.
+
+Policy bubble might be at the level of facemash.  I need to get a bunch of users and see how they interact.  Then I can go on the next big thing. 
+
+It does look quite neat though and it is very serious so I should not worry.  It already looks quite similar to the biggest net companies like amazon, facebook and twitter.  I just need to make it more sophisticated over time.  I plan to filter the main blog on the tags the user likes.  That way they can get personal with what people are saying about their policy interests.  Also I will probably add view counts.  However I think it is great how it is now.  There is already ways to see what you want and know the popularity, relevance, and recency of a post.  I just need to work on the posts more to make them more robust.  Real policy solcitions need to be found on this site.  Data visualizations would be useful.  I will probably go this route.  
+
+The good thing it that I have taken a class in surveys analysis.  You really need to go out there yourself and get this information from people.  Then you do the reports.  It will be a cycle of reasearch, reporting, updating the software, marketing.  This is the product I am creating.  Public opinion data, economic analysis,  debates  etc.  The pages will evolve to support this type of research.  Now need to go to bed.  Good night.
+
 
 
 
