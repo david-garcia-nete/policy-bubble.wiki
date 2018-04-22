@@ -218,6 +218,12 @@ It does look quite neat though and it is very serious so I should not worry.  It
 
 The good thing it that I have taken a class in surveys analysis.  You really need to go out there yourself and get this information from people.  Then you do the reports.  It will be a cycle of reasearch, reporting, updating the software, marketing.  This is the product I am creating.  Public opinion data, economic analysis,  debates  etc.  The pages will evolve to support this type of research.  Now need to go to bed.  Good night.
 
+I really should put policies in the site.  In Public Policy o101 we got policy documents.  Such as government publication on climate change.  I need to pull all those documents from my dagarciawmedu account and put them in the site.  That way the site can evolve to support this type of sophisticated information.  Then when other people intact the beauty of the site will show.
+
+For example if I put all the info I know about climate change in one blog post, talk about it etc.  I could challenge other groups to say what they know.  Then we can analyze our input.  
+
+I think for the very least I need to interview people.  Lots of people.  Get their input and provide conclusions.  These conclusions can appear on the analysis page.  They don't have to be data visualizations. I really need to wait and see what will happen.      
+
 
 
 
