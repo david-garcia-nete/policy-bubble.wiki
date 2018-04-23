@@ -278,6 +278,27 @@ I think I should do a stack overflow for this.  I just want to know how I can us
 
 I could upload the form demo and install the translator and then try to use it to to translate the error messages.  
 
+I am trying to create the stack overflow and I am running into more problem.  My example won't run this.
+
+
+public function onBootstrap(MvcEvent $event)
+    {
+        $application = $event->getApplication();
+        $serviceManager = $application->getServiceManager();
+        $translator = $serviceManager->get('MvcTranslator');
+    }
+
+I get 
+
+Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MvcTranslator" to a factory; are you certain you provided it during configuration? in C:\Apache24\htdocs\formdemo\vendor\zendframework\zend-servicemanager\src\ServiceManager.php on line 681
+
+
+This is bugging me.  Nothing is working like it is supposed to.  I don't want to spend all day on this with not progress.  God please help!!
+
+What should I do?  Maybe I can hop back over to PB and try to get it work.  At least the translator is working there.  Why does AbstractValidator::setDefaultTranslator($translator);  Now work?
+
+
+
 
 
 
