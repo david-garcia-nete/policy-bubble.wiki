@@ -385,6 +385,12 @@ Why can't I get the debugger to work?  It just doesn't want to. Why can't I inst
 
 I can't do this without the debugger.  I am going to install this on my local machine.
 
+OK.  I got the incio to appear for all the elements.  However the translation of the error messages is the only thing that is not working.  Why is it not working?
+
+So I decided to just copy the translations and put them in my file but I am getting compile errors because there are a lot of duplicates.  How can I delete the duplicates.  
+
+Finally I translated the error messages!  OMG.  That was so much work but it could have been worse.  
+
 
 
 
