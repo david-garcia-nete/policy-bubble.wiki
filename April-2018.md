@@ -272,6 +272,14 @@ I might even have to create a form factory.
 
 What I can do is inject the glbal translator into the controller and then pass it to the form.  
 
+This is making me stressed out.  It looks like I am setting up the global translator correctly but I cannot set up the abstract validator correctly.  
+
+I think I should do a stack overflow for this.  I just want to know how I can use the pre-translated-validation-messages https://docs.zendframework.com/zend-validator/messages/#using-pre-translated-validation-messages
+
+I could upload the form demo and install the translator and then try to use it to to translate the error messages.  
+
+
+
 
 
 
