@@ -252,6 +252,14 @@ https://docs.zendframework.com/zend-validator/messages/#using-pre-translated-val
 
 https://zendframework.github.io/zend-i18n-resources/usage/   
 
+https://samsonasik.wordpress.com/2012/10/15/zend-framework-2-translate-validator-messages/
+
+https://docs.zendframework.com/zend-mvc-i18n/services/
+
+http://www.king-foo.com/2013/06/get-your-error-messages-translated-in-zf2-2/
+
+http://www.webvrijheid.nl/zend-framework-2-form-validation-error-messages-translated/
+
 
 
 
