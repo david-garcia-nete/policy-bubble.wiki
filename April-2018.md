@@ -260,6 +260,9 @@ http://www.king-foo.com/2013/06/get-your-error-messages-translated-in-zf2-2/
 
 http://www.webvrijheid.nl/zend-framework-2-form-validation-error-messages-translated/
 
+https://blog.weckx.net/en/translating-zf2-validation-messages/
+
+https://code.i-harness.com/en/q/d4d938
 
 
 
