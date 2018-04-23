@@ -244,7 +244,13 @@ So now that everything is working I think I can remove redundant code.  I am jus
 
 Now I am going to translate the analysis page.  This one will be an easy one to translate. 
 
-I am going to do the contact us page next because it is the next page in the nav bar.          
+I am going to do the contact us page next because it is the next page in the nav bar.       
+
+I just realized that I need to translate the form error messages. 
+
+https://docs.zendframework.com/zend-validator/messages/#using-pre-translated-validation-messages 
+
+https://zendframework.github.io/zend-i18n-resources/usage/   
 
 
 
