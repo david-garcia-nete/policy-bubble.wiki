@@ -264,6 +264,10 @@ https://blog.weckx.net/en/translating-zf2-validation-messages/
 
 https://code.i-harness.com/en/q/d4d938
 
+https://www.google.com/search?q=zend+translate+form+error+messages&rlz=1C1CHBF_enUS774US774&ei=SVHdWr7JLsivggfnhpiYCw&start=0&sa=N&biw=1396&bih=702
+
+I think I am going to have to follow the advice of samsonasik.  I should create a trasnlator for each form and then include it as the valid tor options.  I will do this tomorrow.  
+
 
 
 
