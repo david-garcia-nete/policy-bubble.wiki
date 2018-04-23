@@ -270,6 +270,8 @@ I think I am going to have to follow the advice of samsonasik.  I should create 
 
 I might even have to create a form factory.
 
+What I can do is inject the glbal translator into the controller and then pass it to the form.  
+
 
 
 
