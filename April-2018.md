@@ -393,6 +393,13 @@ Finally I translated the error messages!  OMG.  That was so much work but it cou
 
 I will also need to add my error messages from my custom validators to the language files.
 
+OK.  I translated the error messages.  It need to go home and I did not work at all on the paho sql injection.  But when I come back to this I need to clean up.  I need to make sure I really have all the error messages.  Also I should clean up the comments in the language file.  Some comments don't have values.  
+
+Also I should move the routines to translate the error messages into a form manager.  The translation manager will not do because that one should not have a injected translator.  
+
+Also I have that translator resources package installed which does not really help me much.  However I should keep it.  In the feature I could write a build script to see if it has changed and update my definitions accordingly.  Or I could get rid of it.  I think the former is better because those definitions may change.
+
+
 
 
 
