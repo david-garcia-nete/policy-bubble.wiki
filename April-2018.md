@@ -242,7 +242,9 @@ Well I may have some code redundancy.  I don't think I need to use the nav manag
 
 So now that everything is working I think I can remove redundant code.  I am just going to leave it how it is though.  I need to think more about why I have what I have.  I just got it working.  I am going to wait before I make it the most efficient code. It needs to be very clear to me what I am doing.
 
-Now I am going to translate the analysis page.  This one will be an easy one to translate.         
+Now I am going to translate the analysis page.  This one will be an easy one to translate. 
+
+I am going to do the contact us page next because it is the next page in the nav bar.          
 
 
 
