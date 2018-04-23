@@ -297,6 +297,27 @@ This is bugging me.  Nothing is working like it is supposed to.  I don't want to
 
 What should I do?  Maybe I can hop back over to PB and try to get it work.  At least the translator is working there.  Why does AbstractValidator::setDefaultTranslator($translator);  Now work?
 
+Another thing that bugs me is  this.
+
+$inputFilter->add([
+                'name'     => 'email',
+                'required' => true,
+                'filters'  => [
+                    ['name' => 'StringTrim'],                    
+                ],                
+                'validators' => [
+                    [
+                        'name' => 'EmailAddress',
+                        'options' => [
+                            'allow' => \Zend\Validator\Hostname::ALLOW_DNS,
+                            'useMxCheck'    => false,                            
+                        ],
+                    ],
+                ],
+            ]);
+
+The required true part is not a validator.  How am I supposed to translate that?  I should have at least test a bad email to see if the validators I did set with a translator would work.  If they did then I could 
+
 
 
 
