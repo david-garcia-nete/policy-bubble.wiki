@@ -316,7 +316,76 @@ $inputFilter->add([
                 ],
             ]);
 
-The required true part is not a validator.  How am I supposed to translate that?  I should have at least test a bad email to see if the validators I did set with a translator would work.  If they did then I could 
+The required true part is not a validator.  How am I supposed to translate that?  I should have at least test a bad email to see if the validators I did set with a translator would work. 
+
+Perhaps I can call the forms get messages, loop though them and translate them and then set the messages.  Let me just try this.
+
+ {
+     ["email"] => array(1) {
+         ["isEmpty"] => string(36)
+         "Value is required and can't be empty"
+     }["subject"] => array(1) {
+         ["isEmpty"] => string(36)
+         "Value is required and can't be empty"
+     }["body"] => array(1) {
+         ["isEmpty"] => string(36)
+         "Value is required and can't be empty"
+     }["captcha"] => array(1) {
+         ["badCaptcha"] => string(22)
+         "Captcha value is wrong"
+     }["csrf"] => array(1) {
+         ["notSame"] => string(59)
+         "The form submitted did not originate from the expected site"
+     }
+ }
+
+This is the var_dump for the form get messages.
+
+Well now this code is not working.  The translator is not working. What is wrong with the translator?
+
+The translator works for 'Home' but it does not work for the other messages.  Why not?  But even when it works for home the algorithm does not update the message.  
+
+array(6) {
+    ["email"] => array(1) {
+        ["isEmpty"] => string(36)
+        "Value is required and can't be empty"
+    }["subject"] => array(1) {
+        ["isEmpty"] => string(36)
+        "Value is required and can't be empty"
+    }["body"] => array(1) {
+        ["isEmpty"] => string(36)
+        "Value is required and can't be empty"
+    }["captcha"] => array(1) {
+        ["badCaptcha"] => string(22)
+        "Captcha value is wrong"
+    }["isEmpty"] => array(1) {
+        ["isEmpty"] => string(6)
+        "Inicio"
+    }["badCaptcha"] => array(1) {
+        ["badCaptcha"] => string(6)
+        "Inicio"
+    }
+}
+
+$elements  = $form->getMessages();
+                foreach($elements as $key => $element1){
+                    foreach($element1 as $key => $message){
+                        $message = $this->translator->translate('Home');
+                        
+                        $element[$key] = $message;
+                    }
+                    $elements[$key] = $element;
+                }
+                var_dump($elements); die;
+                $form->setMessages($elements);
+
+This really sucks without a debugger.  I am getting the above array with the above code.
+
+Why can't I get the debugger to work?  It just doesn't want to. Why can't I install this on my local machine?  
+
+I can't do this without the debugger.  I am going to install this on my local machine.
+
+
 
 
 
