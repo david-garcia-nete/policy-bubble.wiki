@@ -268,6 +268,8 @@ https://www.google.com/search?q=zend+translate+form+error+messages&rlz=1C1CHBF_e
 
 I think I am going to have to follow the advice of samsonasik.  I should create a trasnlator for each form and then include it as the valid tor options.  I will do this tomorrow.  
 
+I might even have to create a form factory.
+
 
 
 
