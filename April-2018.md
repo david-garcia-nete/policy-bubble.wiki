@@ -391,6 +391,8 @@ So I decided to just copy the translations and put them in my file but I am gett
 
 Finally I translated the error messages!  OMG.  That was so much work but it could have been worse.  
 
+I will also need to add my error messages from my custom validators to the language files.
+
 
 
 
