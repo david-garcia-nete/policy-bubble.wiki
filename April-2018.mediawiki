@@ -411,6 +411,14 @@ I just had to add this to the local config for s3
 
 I am going to work for paho now.  When I come back to this I am going to continue translating the pages.  Now that I have a good framework for translating form error messages I am in good hands.  I may finish this branch in the comings days.
 
+I am going to translate another page.  PAHO has gotten me a little brain dead.  I need to get some excitement so I can work for them.  Also the cold rain and wind outside is not great for exercise. 
+
+I am going to do the sign in page next.  I don't want to commit to the blog page because then I will want to finish it an I spent all day yesterday at work trying to get form error translation working.
+
+ 
+
+
+
 
 
 
