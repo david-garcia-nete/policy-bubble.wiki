@@ -399,6 +399,19 @@ Also I should move the routines to translate the error messages into a form mana
 
 Also I have that translator resources package installed which does not really help me much.  However I should keep it.  In the feature I could write a build script to see if it has changed and update my definitions accordingly.  Or I could get rid of it.  I think the former is better because those definitions may change.
 
+It's Tuesday morning.  I just want to fix these issues real quick, finish the contact us page and then work for PAHO.
+
+OK. I checked the file and I think I removed the duplicates correctly.  I am going to keep the comments how they are because I want it to be obvious I removed duplicates.  Now I am going to move the code into a form manager.
+
+Alright I put the code into the form manager.  Everything is looking good on this page.  It looks like I need SSL for the s3 bucket to work.  That means I cannot work on the blog pages on localhost unless I set up an ssl certificate.  Maybe I can update the settings though.  
+
+I just had to add this to the local config for s3
+
+'scheme' => 'http',
+
+I am going to work for paho now.  When I come back to this I am going to continue translating the pages.  Now that I have a good framework for translating form error messages I am in good hands.  I may finish this branch in the comings days.
+
+
 
 
 
