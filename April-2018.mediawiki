@@ -422,6 +422,8 @@ I will work on this after I finish the translation branch.
 Also there is a problem.  When I want to go to the page and I need to sign in it says not found after I sign in if the page is a different language.  I am thinking more and more that I should not translate the routes.  I just don't like that urls are not found if the language does not have a correct translation.  I will probably remove this feature.
 
 Also the configuration page it not very mobile friendly.  I will work on these issues.  I think restricting all tables to two columns should do the trick. 
+
+I suppose I could put the language selector on every page for logged out users.  When they hit submit it could send them back to the page they were on.  However this is not a priority right now.  
    
  
 
