@@ -417,7 +417,11 @@ I am going to do the sign in page next.  I don't want to commit to the blog page
 
 In order to make the app mobile friendly I will need to make the captcha image smaller so it is centered.  I will also need to make the post manage page a table with one or two columns.  If it had one column for example the info for each row would appear vertically with <br> tags perhaps.  Currently the rows go horizontally with is not mobile friendly.  It would have the added benefit of providing more space for other things on that page in the future.  Perhaps a separate info box.
 
-I will work on this after I finish the translation branch.   
+I will work on this after I finish the translation branch.
+
+Also there is a problem.  When I want to go to the page and I need to sign in it says not found after I sign in if the page is a different language.  I am thinking more and more that I should not translate the routes.  I just don't like that urls are not found if the language does not have a correct translation.  I will probably remove this feature.
+
+   
  
 
 
