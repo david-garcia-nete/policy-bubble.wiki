@@ -423,7 +423,7 @@ Also there is a problem.  When I want to go to the page and I need to sign in it
 
 Also the configuration page it not very mobile friendly.  I will work on these issues.  I think restricting all tables to two columns should do the trick. 
 
-I suppose I could put the language selector on every page for logged out users.  When they hit submit it could send them back to the page they were on.  However this is not a priority right now.  
+I suppose I could put the language selector on every page for logged out users.  When they hit submit it could send them back to the page they were on.  However this is not a priority right now.  This is as simple as putting the form in the layout rather than the index.  The question is how will I get the page where it is coming from.  I need to work for PAHO now.  I will do this later.
    
  
 
