@@ -415,6 +415,9 @@ I am going to translate another page.  PAHO has gotten me a little brain dead.  
 
 I am going to do the sign in page next.  I don't want to commit to the blog page because then I will want to finish it an I spent all day yesterday at work trying to get form error translation working.
 
+In order to make the app mobile friendly I will need to make the captcha image smaller so it is centered.  I will also need to make the post manage page a table with one or two columns.  If it had one column for example the info for each row would appear vertically with <br> tags perhaps.  Currently the rows go horizontally with is not mobile friendly.  It would have the added benefit of providing more space for other things on that page in the future.  Perhaps a separate info box.
+
+I will work on this after I finish the translation branch.   
  
 
 
