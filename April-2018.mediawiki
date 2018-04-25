@@ -421,7 +421,7 @@ I will work on this after I finish the translation branch.
 
 Also there is a problem.  When I want to go to the page and I need to sign in it says not found after I sign in if the page is a different language.  I am thinking more and more that I should not translate the routes.  I just don't like that urls are not found if the language does not have a correct translation.  I will probably remove this feature.
 
-Also the configuration page it not very mobile friendly.  I will work on these issues.
+Also the configuration page it not very mobile friendly.  I will work on these issues.  I think restricting all tables to two columns should do the trick. 
    
  
 
