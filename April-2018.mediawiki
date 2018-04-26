@@ -468,6 +468,8 @@ I noticed that a lot of form elements are translating by themselves.  I guess th
 I really don't think I am going to translate all the admin pages because I don't have any Spanish speaking admins.  I want to merge this branch as soon as I can and deploy it.  Also I may not do the footer translate form immediately. I can always do these things later.  So right now I can finish translating the entire user module if I just translate the two remaining message pages there.  Then I can translate the message pages in the application and then finish the pages for the blog, posts and settings.
 
 I am going to do this on a different day.  I should work for PAHO and even go to the gym.  
+
+I will need to add the country names to the translation file and translate the output. Also month names I will translate.
  
 
 
