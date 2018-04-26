@@ -470,6 +470,8 @@ I really don't think I am going to translate all the admin pages because I don't
 I am going to do this on a different day.  I should work for PAHO and even go to the gym.  
 
 I will need to add the country names to the translation file and translate the output. Also month names I will translate.
+
+I can just explode the existing date string with spaces and translate the of part and the month part.  However I may want to change the date format just a bit to get 3 instead of 3rd.  Then I can just say x de xxx de xxxx for spanish and say x of xxx of xxxx.  Well we will see about that.  I need to go home now. 
  
 
 
