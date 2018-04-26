@@ -453,6 +453,16 @@ $request->getHeader('referer');
 
 I could just get the refferer in the controller and redirect back to the referrer.  However if I put the translate form in the footer I would still need to check if the user is logged in or not.  I suppose that the layout is a view so this should not be a problem.  Also when the user logs in I hid this form because I don't want to set it to the user language setting.  It's doesn't make sense for a logged in user to have two places to set their preferred language.   So right now I am just going to move this form into the footer and in the controller I can going to redirect to the referrer.  Is there anything else I need to do. 
 
+Well the weird thing is that the form needs to be set in the controller.  In fact all the code in index action is for this.  How can I control a form that is in the layout?
+https://akrabat.com/a-form-in-your-layout/
+http://www.michaelgallego.fr/blog/2012/10/06/how-to-replace-the-action-helper-in-zf-2-and-make-great-widgetized-content/
+
+It looks like I need to do some research.  I am not going to do the research now because I should be working for PAHO.
+
+I am just going to translate the registration page then work for PAHO.  
+
+
+
   
  
 
