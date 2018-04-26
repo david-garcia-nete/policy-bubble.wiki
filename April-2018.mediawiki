@@ -429,6 +429,30 @@ Some of the error messages are not translating.  What is going on?  I think the 
 
 AbstractValidator::setDefaultTranslator($translator);  This actually works in the bootstrap now.  The reason it wasn't working before is because the messages were not complied well. Now that they are in my gettext files this is working so I really don't need to update the controller or forms to translate the error messages.  I am going to remove what I have done earlier and finish translating all error messages with one commit.
 
+I am just wondering.  If I put the logged out translator into the footer where would it take you after you submit.  How does the login page know.
+
+// Remember the URL of the page the user tried to access. We will
+                // redirect the user to that URL after successful login.
+                $uri = $event->getApplication()->getRequest()->getUri();
+                // Make the URL relative (remove scheme, user info, host name and port)
+                // to avoid redirecting to other domain by a malicious user.
+                $uri->setScheme(null)
+                    ->setHost(null)
+                    ->setPort(null)
+                    ->setUserInfo(null);
+                $redirectUrl = $uri->toString();
+
+                // Redirect the user to the "Login" page.
+                return $controller->redirect()->toRoute('login', [], 
+                        ['query'=>['redirectUrl'=>$redirectUrl]]);
+
+This is in the on dispatch method.  So I could just put an on dispatch and check if its going to to the translator submission method.  If it is I could send the requested URI.  However the retested uri is nothing.  They want to stay on the same page.  How can I tell what page the are on.  
+
+$request = $this->getRequest();
+$request->getHeader('referer');
+
+I could just get the refferer in the controller and redirect back to the referrer.  However if I put the translate form in the footer I would still need to check if the user is logged in or not.  I suppose that the layout is a view so this should not be a problem.  Also when the user logs in I hid this form because I don't want to set it to the user language setting.  It's doesn't make sense for a logged in user to have two places to set their preferred language.   So right now I am just going to move this form into the footer and in the controller I can going to redirect to the referrer.  Is there anything else I need to do. 
+
   
  
 
