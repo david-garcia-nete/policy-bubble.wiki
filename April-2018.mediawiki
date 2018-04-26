@@ -425,6 +425,11 @@ Also the configuration page it not very mobile friendly.  I will work on these i
 
 I suppose I could put the language selector on every page for logged out users.  When they hit submit it could send them back to the page they were on.  However this is not a priority right now.  This is as simple as putting the form in the layout rather than the index.  The question is how will I get the page where it is coming from.  I need to work for PAHO now.  I will do this later.
    
+Some of the error messages are not translating.  What is going on?  I think the wild cards are not working.  OK.  All I had to do was inject the translator into the controller and pass it to the form and use it in the validator options.  I wonder if I still need my form manager.  Let me just see.
+
+AbstractValidator::setDefaultTranslator($translator);  This actually works in the bootstrap now.  The reason it wasn't working before is because the messages were not complied well. Now that they are in my gettext files this is working so I really don't need to update the controller or forms to translate the error messages.  I am going to remove what I have done earlier and finish translating all error messages with one commit.
+
+  
  
 
 
