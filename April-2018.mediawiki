@@ -499,7 +499,7 @@ For now I am just going to do countries.  I think Spanish people will be happy I
 
 Well actually I should translate everything.  Even if it is just the major cities.  I will skip the regions because it appears PB is just using abbreviations.  I need to do the reverse translations now.  In the English file should I leave the translation blank or translate it back to English?  I don't think people should be allowed to search in spanish if they are using the Enlgish locale.  Also it provides uniformity to the file since all the entries have blank translations.  I am so happy that I have arrived at a solution for this important issue.  I think when people use the site they are going to realize Hey most of the posts from United States are in English.  Of course in the future I will let users filter posts from the USA to ones written in spanish if they want to.  I should start storing the locale soon so all posts can be categorized. In fact that may be the next branch I work on.  Or I can do it in this branch.  What if someone uses the spanish locale and writes in english.  Although that is unlikley it would be weird if someone chooses to filter on spanish and get a post written in english.  Therefore this might not be a good idea.  I will hold off on this.
 
-
+So I will do the revers translations in the search now.  Then I will translate the major cities. Then I can move on from this issue for good.  :P
 
 
 
