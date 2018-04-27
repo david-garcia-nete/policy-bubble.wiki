@@ -509,7 +509,7 @@ Well now it appears that PB is giving the full region name.  Oh my gosh.  I am d
 
 I finished translating the blog page and I have gotten a bit of a headache reading english posts with my locale set to spanish.  Perhaps it is a good idea to store the locale of the user in the post.  However.  Like I said.  The user knows that some data it written for them by PB and some is written by users.  If they want relevant content then they really should filter based on tags.  That is the real way to see stuff in your language no matter the location and language setting of the user.  
 
-Perhaps I should translate the admin pages because it might give me some perspective on how administration works across language boundaries.  Also I could say I am an equal opportunity employer.  That is important for business.  
+Perhaps I should translate the admin pages because it might give me some perspective on how administration works across language boundaries.  Also I could say I am an equal opportunity employer.  That is important for business.  But seriously it would take me no time at all to translate those pages if I needed to.
 
 
 
