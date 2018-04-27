@@ -472,6 +472,18 @@ I am going to do this on a different day.  I should work for PAHO and even go to
 I will need to add the country names to the translation file and translate the output. Also month names I will translate.
 
 I can just explode the existing date string with spaces and translate the of part and the month part.  However I may want to change the date format just a bit to get 3 instead of 3rd.  Then I can just say x de xxx de xxxx for spanish and say x of xxx of xxxx.  Well we will see about that.  I need to go home now. 
+
+The country is not translating.  What is going on here?
+
+I think I should use entire region name not just the abbreviation.  This will avoid confusion especially in translation.  Actually I think I am going to skip translating the region and city right now.  These areas a really delicate and I am not even getting the full region name from geoplugin.  I think that once spanish user identify the country,  identifying the state and city within that country it really a matter of knowing the language of that country.  I can always come bacl to this.
+
+Well since geoplugin is using two letters for the region I don't think I will translate this.  I would love to and it's not hard but since geoplugin is not even going to use the full names I will save this for later.
+
+Let me do major cities though.  Actually I will skip the cities for now because I don't want to translate only part of the worlds cities.  That is completeness and I don't want people to think that policy bubble only cares about the biggest cities.  That is not true.
+
+
+
+
  
 
 
