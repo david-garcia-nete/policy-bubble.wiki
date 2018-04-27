@@ -503,6 +503,10 @@ So I will do the revers translations in the search now.  Then I will translate t
 
 I will need tu make PB completely tuteo or not tuteo.  Most likely not tuteo because everyone's opinion is their own and public policy is always formal.  However I will consult Elena on this.  
 
+Perhaps I wont translate the cities until I get more users.  It's really hard to tell until I know how the app is going to behave.  For example Mexico city.  That is not even in the list I have. I really don't need to worry about it right now.  Once I have a list I can just export it and translate it.  Now I have nothing.  
+
+Well now it appears that PB is giving the full region name.  Oh my gosh.  I am done!  Now I need to finish translating the blog page.  Translating the rest of the app should be easy.  By the way.  I may want to translate the admin pages because if the site grows quickly and I need admins from other languages I don't want to be bogged with translating that stuff.  However we will see.
+
 
 
 
