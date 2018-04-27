@@ -507,6 +507,10 @@ Perhaps I wont translate the cities until I get more users.  It's really hard to
 
 Well now it appears that PB is giving the full region name.  Oh my gosh.  I am done!  Now I need to finish translating the blog page.  Translating the rest of the app should be easy.  By the way.  I may want to translate the admin pages because if the site grows quickly and I need admins from other languages I don't want to be bogged with translating that stuff.  However we will see.  Admin privileges are probably something I don't want to give out until the sire is making money.  Also I could translate these pages really quick.
 
+I finished translating the blog page and I have gotten a bit of a headache reading english posts with my locale set to spanish.  Perhaps it is a good idea to store the locale of the user in the post.  However.  Like I said.  The user knows that some data it written for them by PB and some is written by users.  If they want relevant content then they really should filter based on tags.  That is the real way to see stuff in your language no matter the location and language setting of the user.  
+
+
+
 
 
 
