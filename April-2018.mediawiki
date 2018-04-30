@@ -517,6 +517,8 @@ I just realized I need to translate the email messages as well.  This includes t
 
 In the user/view/user folder I still need to translate the message, reset-password, and set-password pages.
 
+OK.  I translated these pages.  Now I need to translate the email messages and I should be done with the user module however it is late and I need to go to bed.  I will have to do this later.  After translating the emails I just need to translate a few pages in the application module.  
+
 
 
 
