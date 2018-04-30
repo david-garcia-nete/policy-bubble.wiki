@@ -519,6 +519,21 @@ In the user/view/user folder I still need to translate the message, reset-passwo
 
 OK.  I translated these pages.  Now I need to translate the email messages and I should be done with the user module however it is late and I need to go to bed.  I will have to do this later.  After translating the emails I just need to translate a few pages in the application module.  
 
+I was testing the email translations.  I got
+
+An error occurred
+An error occurred during execution; please try again later.
+Additional information:
+Doctrine\DBAL\Exception\UniqueConstraintViolationException
+File:
+/var/www/html/vendor/doctrine/dbal/lib/Doctrine/DBAL/Driver/AbstractMySQLDriver.php:70
+Message:
+An exception occurred while executing 'UPDATE user SET email = ?, status = ? WHERE id = ?' with params ["", 2, "5"]:
+
+SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'email_idx'
+
+That is because I deleted two accounts.  When I delete accounts I set the email = "";  That is not good because in this case there are two with "".  Why did I no just remove the record the first time?
+
 
 
 
