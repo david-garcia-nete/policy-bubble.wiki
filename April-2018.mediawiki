@@ -536,6 +536,8 @@ That is because I deleted two accounts.  When I delete accounts I set the email 
 
 I believe I have finished translating the user module.  Now I have a few more in the application module.  I might even finish this before Texas which would be nice but not necessary.  I need to go home now so I may translate a few pages every day until it is done.  I should do the post view next.
 
+I need to remember to translate my validators as well.
+
 
 
 
