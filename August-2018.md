@@ -1,1 +1,1 @@
-I just noticed that I can't advance the audio in PB.  What is going on here?
+I just noticed that I can't advance the audio in PB.  What is going on here?  Actually I can.  Maybe it was because I was editing.
