@@ -6,6 +6,6 @@ How can I start updating the name?  Well this really interferes with the name.
 
 I think a serial number would be good for policy bubble and maybe spms.  after all, programs that require serial numbers and or logins are really smart programs.  Unfortunately most of my programs have been online.  Can't I have more programs.
 
-THe bullets on the privacy policy are out of line on a bobile phone.  Also on the about page I say user's but it should be users'.
+The bullets on the privacy policy are out of line on a mobile phone.  Also on the about page I say user's but it should be users'.
 
  
