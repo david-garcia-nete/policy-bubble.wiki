@@ -10,7 +10,7 @@ I think a serial number would be good for policy bubble and maybe spms.  after a
 
 = Looks =
 
-The bullets on the privacy policy are out of line on a mobile phone.  Also on the about page I say user's but it should be users'.
+The bullets on the privacy policy are out of line on a mobile phone.  Also on the about page I say user's but it should be users'.  Also the text size is different on the three policy pages.  I need to make the formatting the same.
 
 = Work  - completed =
 
