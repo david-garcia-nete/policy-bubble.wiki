@@ -10,7 +10,9 @@ I think a serial number would be good for policy bubble and maybe spms.  after a
 
 = Looks =
 
-The bullets on the privacy policy are out of line on a mobile phone.  Also on the about page I say user's but it should be users'.  Also the text size is different on the three policy pages.  I need to make the formatting the same.  I cannot ssh into the server.  I add my new IP to the security group but I still can't.  What is going on?  It says it is timing out. Maybe the network is blocking outbound ssh connections.  
+The bullets on the privacy policy are out of line on a mobile phone.  Also on the about page I say user's but it should be users'.  Also the text size is different on the three policy pages.  I need to make the formatting the same.  I cannot ssh into the server.  I add my new IP to the security group but I still can't.  What is going on?  It says it is timing out. Maybe the network is blocking outbound ssh connections.  Well if I allow traffic from anywhere it works.  I will probably just remove this when I'm done.  It's weird that using my IP doesn't work.  I have even tried using cidr notation.  I won't worry about it too much.
+
+
 
 = Work  - completed =
 
