@@ -1,1 +1,3 @@
 This is kind of my private wiki.  So I wanted to put some private thoughts here.  I do need to finish the SharePoint project.  However there are some personal things I need to do.  I'm going to call about the apartment and townhouse stuff this afternoon.  I would like to get some exercise even if I just run to the park and do strength training.  Until then I'm going to work on the SharePoint project.  
+
+I have nothing in my pipeline.  I should finish studying for my certification before I work on PB.  The deadline is around the corner. 
