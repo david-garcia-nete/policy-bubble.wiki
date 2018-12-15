@@ -20,7 +20,7 @@ Really just go to these sections in Walmart.  Pick up a few items that you will 
 So what kind of used stuff related to my interests could I flip?  
 
 Entertainment -  Old movies, music (already doing that but not selling yet)
-Health - Skates, Cars, Airplanes, Boats  etc
+Health - Skates, Cars, Airplanes, Boats, Houses  etc
 Faith - Seminars  (Basically I would just give general inspiration talks for free as needed or regularly)
 Work - Computers, Software (Already doing this.  Currently not having much luck)  However I can sell the service on my Web site.  
 
@@ -29,4 +29,6 @@ So basically if I want a Web shop I should sell Skates, Cars, Airplanes, Boats  
 I guess I should create that Web shop now because I can't sell on my site until it's there.
 
 There is only one problem.  If I do this Robert is going to say that I should get a job.  I do feel bad that all his money is going down the drain while I'm in this apartment.  
+
+Therefore I should do this by myself.  I should get a new credit card and use it to move to El Salvador.  However I can't pay rent there because I don't have income.  
 
