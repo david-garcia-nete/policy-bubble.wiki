@@ -24,3 +24,9 @@ Health - Skates, Cars, Airplanes, Boats  etc
 Faith - Seminars  (Basically I would just give general inspiration talks for free as needed or regularly)
 Work - Computers, Software (Already doing this.  Currently not having much luck)  However I can sell the service on my Web site.  
 
+So basically if I want a Web shop I should sell Skates, Cars, Airplanes, Boats  etc
+
+I guess I should create that Web shop now because I can't sell on my site until it's there.
+
+There is only one problem.  If I do this Robert is going to say that I should get a job.  I do feel bad that all his money is going down the drain while I'm in this apartment.  
+
