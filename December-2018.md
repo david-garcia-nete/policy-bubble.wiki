@@ -4,5 +4,18 @@ However I would have to update my disclosure policy.  I think it would be better
 
 SBA
 
-I should did and SBA quiz and realized I am not good at marking.  I don't even know what products I could buy and resell to customers.  That sucks.  For that reason I believe I should make a simple Web shop on Policy Bubble. It would allow me think about what products related to my business that I could sell. 
+I should did and SBA quiz and realized I am not good at marking.  I don't even know what products I could buy and resell to customers.  That sucks.  For that reason I believe I should make a simple Web shop on Policy Bubble. It would allow me think about what products related to my business that I could sell. Actually I could start thinking about that now and create the shop later.  So what is related?
+
+Well as the name David's Web Sites indicates I should have multiple Web sites.  Therefore I might want to create one just for music if I really want to be in the music business.  Or one for programming.  One for skating.  One fir pilots.  However this is a lot of work and it's easier to keep everything in one place.
+
+I have the most fun with the music so I suppose I could offer dance lessons.
+Retail:
+Entertainment -
+Health - 
+Faith - 
+Education - 
+
+Really just go to these sections in Walmart.  Pick up a few items that you will sell on your store.  Ideally I would buy some stuff, modify it, and resell it.  I could be used stuff.
+
+So what kind of used stuff related to my interests could I flip?
 
