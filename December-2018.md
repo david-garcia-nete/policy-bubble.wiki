@@ -2,3 +2,7 @@ I'm thinking I should make the articles on PB paid again.  As I read the Freelan
 
 However I would have to update my disclosure policy.  I think it would be better to create a Web shop.  That way people can actually review what they are paying for.
 
+SBA
+
+I should did and SBA quiz and realized I am not good at marking.  I don't even know what products I could buy and resell to customers.  That sucks.  For that reason I believe I should make a simple Web shop on Policy Bubble. 
+
