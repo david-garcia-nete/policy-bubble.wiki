@@ -17,5 +17,10 @@ Education -
 
 Really just go to these sections in Walmart.  Pick up a few items that you will sell on your store.  Ideally I would buy some stuff, modify it, and resell it.  I could be used stuff.
 
-So what kind of used stuff related to my interests could I flip?
+So what kind of used stuff related to my interests could I flip?  
+
+Entertainment -  Old movies, music (already doing that but not selling yet)
+Health - Skates, Cars, Airplanes, Boats  etc
+Faith - Seminars  (Basically I would just give general inspiration talks for free as needed or regularly)
+Work - Computers, Software (Already doing this.  Currently not having much luck)  However I can sell the service on my Web site.  
 
