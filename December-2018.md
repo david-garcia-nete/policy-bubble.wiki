@@ -4,5 +4,5 @@ However I would have to update my disclosure policy.  I think it would be better
 
 SBA
 
-I should did and SBA quiz and realized I am not good at marking.  I don't even know what products I could buy and resell to customers.  That sucks.  For that reason I believe I should make a simple Web shop on Policy Bubble. 
+I should did and SBA quiz and realized I am not good at marking.  I don't even know what products I could buy and resell to customers.  That sucks.  For that reason I believe I should make a simple Web shop on Policy Bubble. It would allow me think about what products related to my business that I could sell. 
 
