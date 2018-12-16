@@ -34,3 +34,4 @@ Therefore I should do this by myself.  I should get a new credit card and use it
 
 I should create a delete confirmation page for post deletion on PB.  It would be a shame if I accidentally deleted a post I worked hard on.  I’m sure others would feel the same.  
 
+I should say Public Posts on the analysis pages.  
