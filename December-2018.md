@@ -34,4 +34,4 @@ Therefore I should do this by myself.  I should get a new credit card and use it
 
 I should create a delete confirmation page for post deletion on PB.  It would be a shame if I accidentally deleted a post I worked hard on.  I’m sure others would feel the same.  
 
-I should say Public Posts on the analysis pages.  Should I say active users?  Yes.  I'm a little concerned about how I candle the activation and deactivation of users.  Well basically I allow the admin
+I should say Public Posts on the analysis pages.  Should I say active users?  Yes.  I'm a little concerned about how I handle the activation and deactivation of users.  Well basically I allow the admin admin to deactivate a user but this really does nothing.  So I should not say active users.  Actually I shoudn't mention users.  One user may have two accounts.  So I could say "User Accounts".  Also I should say "Private Posts"    
