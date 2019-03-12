@@ -71,6 +71,10 @@ zendframework/zend-test suggests installing zendframework/zend-mvc-console (^1.1
 
 By the way.  I'm thinking I should treat the store like the blog.  All users should be able to sell, not just me.  Yes, I may be the only one that sells at first but I want to have the infrastructure to make it a collaborative area.  However I would need to make multiple store fronts.  Well not really.  
 
-However what would make this collaborative store better than others?  Well it's based on policy?  That's weird.  How can you enforce that?  I could attach products to blog posts.  That way they can say where this is something they can sell. 
+However what would make this collaborative store better than others?  Well it's based on policy?  That's weird.  How can you enforce that?  I could attach products to blog posts.  That way they can say whether this is something they can sell. 
+
+Also I wouldn't have to create a bunch of product, category and brand tables and MVC components.  The products can be part of the posts.  The categories part of the tags.  The brand is the user.  I would just need to track orders and payments and create a cart object.   
+
+
 
 
