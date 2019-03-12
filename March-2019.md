@@ -75,6 +75,10 @@ However what would make this collaborative store better than others?  Well it's 
 
 Also I wouldn't have to create a bunch of product, category and brand tables and MVC components.  The products can be part of the posts.  The categories part of the tags.  The brand is the user.  I would just need to track orders and payments and create a cart object.   
 
+I think the idea of blogging an selling at the same time is weird though.  Can I give an example.  What if I blog and say this blog post is about a service I offer.  Here is the price.  Ekolog would have kicked my ass.  
+
+Well it's better than what I had.  I had people paying in order to post.  How about reversing that and having people get paid to post.  It's just really hard to keep inventory.  If I'm the only one selling I can do that better.  Well guess users would just need to keep inventory.  
+
 
 
 
