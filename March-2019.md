@@ -79,6 +79,10 @@ I think the idea of blogging an selling at the same time is weird though.  Can I
 
 Well it's better than what I had.  I had people paying in order to post.  How about reversing that and having people get paid to post.  It's just really hard to keep inventory.  If I'm the only one selling I can do that better.  Well guess users would just need to keep inventory.  
 
+So an example of a post that I could sell would be a post about database administrations.  I could say hey this is just a service I have.  Here is my price.  Or I could say hey, this is a product I think would really help to improve my policy interests.  For example I could say hey.  I would create a web site for you for $140/hour.  If you would like this service just click buy now.  
 
+This presents some problems.   First it's hard for people to find products.  Some in your steam are just blog posts and others are products.  I could put a product only filter on the blog.  
+
+That way people could not only see public opinion, they could buy it.  
 
 
