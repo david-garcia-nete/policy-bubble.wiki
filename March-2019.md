@@ -10,6 +10,65 @@ I mean I really need to think about this.
 I was thinking I could make business digitization one of my products.  I could charge per hour.  What about my categories and brands?  So for my categories I can have the things I'm interested in like aviation, music, sports etc.  For the brands I can either make my own brand or sell a real brand.  I could partner with colleagues and help them sell for a commission. Really it would be a marketplace for all.  Just like with your blog you need to start small.  
 
 So this sounds great.  I just need to set up development on my local computer and get started!
+
+I did composer install and got some suggestions to install php modules.  If I run into problems on the site this list may help.
+
+aws/aws-sdk-php suggests installing aws/aws-php-sns-message-validator (To validate incoming SNS notifications)
+beberlei/DoctrineExtensions suggests installing nesbot/carbon (Alternative to DateTime)
+beberlei/DoctrineExtensions suggests installing zf1/zend-date (Alternative to DateTime)
+zendframework/zend-view suggests installing zendframework/zend-feed (Zend\Feed component)
+zendframework/zend-view suggests installing zendframework/zend-navigation (Zend\Navigation component)
+zendframework/zend-view suggests installing zendframework/zend-permissions-acl (Zend\Permissions\Acl component)
+zendframework/zend-mvc suggests installing http-interop/http-middleware (^0.4.1 to be used together with zend-stratigility)
+zendframework/zend-mvc suggests installing zendframework/zend-log (^2.9.1  To provide log functionality via LogFilterManager, LogFormatterManager, and LogProcessorManager)
+zendframework/zend-mvc suggests installing zendframework/zend-mvc-console (zend-mvc-console provides the ability to expose zend-mvc as a console application)
+zendframework/zend-mvc suggests installing zendframework/zend-psr7bridge ((^0.2) To consume PSR-7 middleware within the MVC workflow)
+zendframework/zend-mvc suggests installing zendframework/zend-servicemanager-di (zend-servicemanager-di provides utilities for integrating zend-di and zend-servicemanager in your zend-mvc application)
+zendframework/zend-mvc suggests installing zendframework/zend-stratigility (zend-stratigility is required to use middleware pipes in the MiddlewareListener)
+symfony/console suggests installing symfony/event-dispatcher
+symfony/console suggests installing symfony/lock
+symfony/console suggests installing symfony/process
+doctrine/cache suggests installing alcaeus/mongo-php-adapter (Required to use legacy MongoDB driver)
+zendframework/zend-form suggests installing zendframework/zendservice-recaptcha (in order to use the ReCaptcha form element)
+zendframework/zend-cache suggests installing ext-apc (APC or compatible extension, to use the APC storage adapter)
+zendframework/zend-cache suggests installing ext-apcu (APCU >= 5.1.0, to use the APCu storage adapter)
+zendframework/zend-cache suggests installing ext-dba (DBA, to use the DBA storage adapter)
+zendframework/zend-cache suggests installing ext-memcache (Memcache >= 2.0.0 to use the Memcache storage adapter)
+zendframework/zend-cache suggests installing ext-memcached (Memcached >= 1.0.0 to use the Memcached storage adapter)
+zendframework/zend-cache suggests installing ext-mongo (Mongo, to use MongoDb storage adapter)
+zendframework/zend-cache suggests installing ext-redis (Redis, to use Redis storage adapter)
+zendframework/zend-cache suggests installing ext-wincache (WinCache, to use the WinCache storage adapter)
+zendframework/zend-cache suggests installing ext-xcache (XCache, to use the XCache storage adapter)
+zendframework/zend-cache suggests installing mongofill/mongofill (Alternative to ext-mongo - a pure PHP implementation designed as a drop in replacement)
+zendframework/zend-authentication suggests installing zendframework/zend-ldap (Zend\Ldap component)
+doctrine/doctrine-module suggests installing doctrine/data-fixtures (Data Fixtures if you want to generate test data or bootstrap data for your deployments)
+doctrine/doctrine-module suggests installing zendframework/zend-mvc-console (^1.1.10 if you are using ZF3)
+ocramius/proxy-manager suggests installing ocramius/generated-hydrator (To have very fast object to array to object conversion for ghost objects)
+ocramius/proxy-manager suggests installing zendframework/zend-soap (To have the Soap adapter (Remote Object feature))
+ocramius/proxy-manager suggests installing zendframework/zend-xmlrpc (To have the XmlRpc adapter (Remote Object feature))
+doctrine/migrations suggests installing jdorn/sql-formatter (Allows to generate formatted SQL with the diff command.)
+paragonie/random_compat suggests installing ext-libsodium (Provides a modern crypto API that can be used to generate random bytes.)
+zendframework/zend-math suggests installing ext-bcmath (If using the bcmath functionality)
+zendframework/zend-math suggests installing ext-gmp (If using the gmp functionality)
+zendframework/zend-captcha suggests installing zendframework/zend-text (Zend\Text component)
+zendframework/zend-captcha suggests installing zendframework/zendservice-recaptcha (ZendService\ReCaptcha component)
+zendframework/zend-mail suggests installing ext-intl (Handle IDN in AddressList hostnames)
+zendframework/zend-i18n suggests installing ext-intl (Required for most features of Zend\I18n; included in default builds of PHP)
+zendframework/zend-session suggests installing mongodb/mongodb (If you want to use the MongoDB session save handler)
+zendframework/zend-json suggests installing zendframework/zend-json-server (For implementing JSON-RPC servers)
+zendframework/zend-json suggests installing zendframework/zend-xml2json (For converting XML documents to JSON)
+phpunit/phpunit-mock-objects suggests installing ext-soap (*)
+sebastian/global-state suggests installing ext-uopz (*)
+zendframework/zend-debug suggests installing ext/xdebug (XDebug, for better backtrace output)
+zendframework/zend-developer-tools suggests installing aist/aist-git-tools (Show you informations about current GIT repository)
+zendframework/zend-developer-tools suggests installing bjyoungblood/bjy-profiler (Version: dev-master, allows the usage of the (Zend) Db collector.)
+zendframework/zend-developer-tools suggests installing jhuet/zdt-logger-module (Show you log data from Zend\Log)
+zendframework/zend-developer-tools suggests installing ocramius/ocra-service-manager (OcraServiceManager can help you track dependencies within your application.)
+zendframework/zend-developer-tools suggests installing san/san-session-toolbar (SanSessionToolbar can help you see current Zend\Session data you're using within your application.)
+zendframework/zend-developer-tools suggests installing snapshotpl/zf-snap-event-debugger (ZfSnapEventDebugger can help you debug events from Zend\EventManager)
+phpunit/phpunit suggests installing phpunit/php-invoker (^1.1)
+zendframework/zend-test suggests installing zendframework/zend-mvc-console (^1.1.8, to test MVC <-> console integration)
+
  
 
 
