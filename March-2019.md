@@ -83,6 +83,10 @@ So an example of a post that I could sell would be a post about database adminis
 
 This presents some problems.   First it's hard for people to find products.  Some in your steam are just blog posts and others are products.  I could put a product only filter on the blog.  
 
-That way people could not only see public opinion, they could buy it.  
+That way people could not only see public opinion, they could buy it.  I just need to think about the work flow.  So everyone has a cart.  Even if your not signed in.  
+
+But don't you think it's weird that people could respond to products with their own?  Not really.  That's actually a good thing.
+
+So your just improving how people interact with blog posts.  Or I could just skip all this and start blogging about the products and services I offer.  If I just keep people updated on my prices and availability then we are golden.  No need to create more site complexity.  Let me just try this.  
 
 
