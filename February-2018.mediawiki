@@ -1,3 +1,99 @@
+I just realized that I can use PHP's chmod function  to change the access permissions of the files.  If somone tries to access a private file using the url PHP will give a file read error and I can provide a graceful error message to the user.   If the user wants to access the file the video would still need to be accessible.  How can I make it accessible only to the user?  Perhaps I can differentiate using the OS users.  Perhaps php can create linux user account for the user.  Can I use symbolic links?  If the file is private I could put the file in a private folder within the public folder.    So with a symbolic link you can put the real files in your folder.  Then you can create a link to them in another folder.  Well I know how to let only a user see the video.  Zend does that.  Perhaps I can put the file in the data directory and proivde a ../../ type path to it in the html video tag.  The src must be a url.    Perhaps I can chmod the file when the user and only the user wants to see it.  Or perhaps I can use a different apache user for the user.  I need to com back to this.  I have some work I need to do. 
+
+Perhaps I can make the the user authenicate with apache.  Perhaps I can put an .htaccess file in the video directory that limits access to localhost.  
+https://olegkrivtsov.github.io/using-zend-framework-3-book/html/en/Zend_Skeleton_Application/Blocking_Access_to_the_Website_by_IP_Address.html
+
+Require ip <your_ip_address>
+
+I am just wondering if I should have regular comments for posts like amazon does.  It would be nice for people to review the posts.  I am just not there yet.  I just realized that I don't need to lines at the bottom of the edit post upload images page after the photos gallery.  A double line is appearing there and I need to remove the <hr/> tag from the edit2.phtml page when I have time to work on PB.  Also the other pages may have this problem.  
+
+I finished the high priority items at work so I have some time to work on policy bubble.  Let me start by making the video folder accessible to localhost only.  Also I will need to allow users to create private posts again.  I should find the commit where I undid that.  Also I was thinking about allowing users to add multiple videos to a post.  However I decided against that for size resons so I will not revisit that.  For now just lock non local access to videos and the enable private posts.  I can work on the user profile functionality after that.  I also I should remove the double line in the edit2.phtml page.  That is super easy.
+
+Well I am trying to log in and I can't.  I can't even reset my password or register a new user.  What is going on?  When I debug it says the form is invalid but there is no more info.  Maybe is is that session parameter I added to the php config.    Yes that was it.  I removed it from my config on my localhost which is fine.
+
+OK.  I removed the extra line.  Now I am going to make the video folder private.  Done.  Now I am going to allow posts to be private again.  I need to find the commit where I undid that.  
+
+Well I added the status option back in but if I log out and I can still see a draft post.  Did I forget to update the privileges?  It looks like I have no privilege for that.  I need to make a privelege, or logic, no one can view a draft post unless the user owns the post.  
+
+Well I added 
+
+if ($permission=='post.draft.own.view' 
+                && $params['post']->getUser()->getId()==$currentUser->getId()
+                && $params['post']->getStatus()==2)
+            return true;
+        
+        if ($permission=='post.draft.own.view' && $params['post']->getStatus()==1)
+            return true;
+            
+to    RbacAssertionManager.  If I am not logged in and I want to view a public post I get redirected to the login page.  Why is that?  Is that because I changed 
+
+['actions' => ['view'], 'allow' => '*'],
+
+to
+
+['actions' => ['view'], 'allow' => '+post.draft.own.view'],
+
+in the config file.  Perhaps when it sees that the user is not logged in and that it doesn't have * it says hey, you need to be logged in to see this post.  That was not my original plan.    The filterAccess method of the   User\Service\AuthManager  has logic for dealing with the configuration.  I can see why the user is being redirected to the login page.  How can I fix this.  I can say && !post.draft.own.view in order to avoid this.  Well I can still see the draft post.  It looks like it is giving me access no matter what.  
+
+Wow this is really a pain in the ass.  I have tried several things in the access filter.  
+
+if ($allow=='+post.draft.own.view')
+                        $permission = substr($allow, 1);
+                        if ($this->rbacManager->isGranted(null, $permission))
+                            return self::ACCESS_GRANTED; 
+                           
+if ($allow=='+post.draft.own.view')
+                        $permission = substr($allow, 1);
+                        if ($this->rbacManager->isGranted(null, $permission))
+                            return self::ACCESS_GRANTED; 
+                        else
+                            return self::ACCESS_DENIED;
+                            
+if ($allow=='+post.draft.own.view')
+                        // Anyone is allowed to see the page.  More checks added later.
+                        return self::ACCESS_GRANTED; 
+                        
+I am getting tired of fiddling around with this.   Instead of doing this in the access filter I should do this in the controller.  
+
+Well maybe I need to think about this.  I can just say in the controller that if the post is a draft and the user does not equal the user of the post then they should be redirected.  So what logic should I put in the controller.  
+
+// Only the post owner can see a draft post.
+        if(($post->getUser()->getId()!= $this->currentUser()->getId())&& $post->getStatus==1){
+            return $this->redirect()->toRoute('not-authorized'); 
+        }
+  
+  Well I can make drafts visible only to the owner.  What if I want to make posts viewable only to a group or a set of users?  That is functinality I would have to add later on.    I would have to allow users to be admins of their own posts.  That is they could add users to the posts.  It would be something like google docs or youtube videos.  They can wither be public, private or unlisted.  If they are private more user can be added.  So what I could do is I could display a link on the post for the owner that says invite users to this post.  This is getting very facebooky and might not be viable right now.  I really want public policy things right now.  Anyway that is a good option for private policy.  If an organization wants to use policy bubble within.  They could create an account and share posts within the organization.  They could also filter based on that organization.  However I am getting way ahead of myself.  There are many unanswered questions here.
+  
+  First of all what would be displayed in the news feed?  Just things for that organization?  That is possible.  Well then I would just have to add a setting to the news feed to filter on a particular group.  Also I would have to add permissions to that group.  So how would users add permissions to a group?  I think I am getting out of line with the goals of policy bubble.  Maybe I will create an offshoot of policy bubble called private bubble that will be taylor made for oganizations.  However policy bubble if a public policy web site.  This type of functionality is not needed right now.  If I do private bubble the privacy issues would have to be part of the core functionality. 
+  
+  For example with private bubble I could say hey.  This is a web site where issues can be created to improve policy making within an organization.  Your new feed will only have posts from users within your domain.   The admin could set up the domain.  Wow I am just getting way off track.  These are good thoughts but I don't have any good conclusions.  There are plenty of task managers for organizations.  I would be competing with them.  I am not sure why there are  not task managers for the whole world.  Maybe it was just never needed.  Anyway I am going to test this.  This is working.  I am going to commit this and work on the user functionality.
+
+# Profile Page
+  
+  OK.  So looking at last month's  notes I can see that I should add the user name to the post.  Well that is very easy.  What I really need to do is creat a profile page.  The problem is that I already have a profile page and a settings page.  What is the profile page going to look like?  I think that when you click on the user name.
+  
+  I feel bad that I have not completed the paypal thing and the search.  If I published the site right now. I would definitley need paypal, seach.  The user profile thing is not really necessary.  I think I should go back and not skip fowarwad.  Beleieve it or not but the search is not really necessary either.  Users can filter on the most popular tags.  So if I go back and implement paypal and publish policy bubble. I could then add a search and then work on the user profiles.  I really think each task will affect the one that comes after it.  Perhaps I want to include a search on highest paying posts for example.  That could really affects the sucess of the site so I am going to go back and not skip ahead.
+  
+# Paypal
+  
+  I am going to go back and work on the paypal functinality.  That is because I don't think I should skip of anything until later.  I need to address everything in order because everything is built on top of what comes previous.  OK.  I need to spin up an amazon server.  
+  
+  I have sshed to the server.  Now I need to configure it.  I need to install apache and php and mysql.  
+  
+  https://developernote.com/2017/10/configuring-sendmail-with-gmail-relay-on-ubuntu-16-04/
+
+It looks like the server is ready for people to start using it.  However I would like to implement the thing to limit the posts based on the subscriptions level.  I think I should keep the video size to 2 gb.  anything larger is just not nessary.  I am just afraid the site will crash.  Hell the instance is only 8gb.  I should probably start figuring out how I am going to store photos and videos in s3.  Also I should put the database in rds.  Also I should probably not send email through gmail.  Well I used simple solutions for everything.  Now that paypal has forced me to go public I need to go back and fix these things before moving forward.  I might even delete the instance.  However I should do paypal first because that's why I made this public.  Once it is done I can fix the other issues with going public.  Also I keep getting a session error and I have to delete all the sessions.  That needs to be fixed as well.  Also I should do ssl.  There is a lot to do with just the code I already have.  Perhaps I could pause the instance.  Well I want Paul to see it.  So I can see that there is a lot to do.  I need to do some stuff for Eduardo so I am going to work on this later.
+
+One thing to think about is the popular tags.  If people pay to post more it may be that their tags are going to be the most popular.  Since policy bubble wants to solve real problems it would be good to have bronze, silver, and gold tag clouds.  That way people cloud see what tags are popular among the rich and poor.  Maybe if they are the same then we could see some progress.  Politics should be about the rick helping the poor so if that is not happening the policy bubble will make it clear.  It would be very easy to add these extra boxes.  I am a bit nervous about how the server can handle public traffic so it's good I published PB now.  I can address those issues with time.   So in short I need to deal with the money issues first.  Then I need to deal with the scalibility issues.
+
+It's Saturaday and I am at home.  I need to do the paypal thing now.  Let me set up my dev environment.  I will need to pull from github.  I have my deveopment environment set up now.  Now I need to work on the paypal issue.  What exactly am I going to do?  
+  
+https://youtu.be/8ArEzyCEKl4
+
+https://paypal.github.io/PayPal-PHP-SDK/
+  
+
+
 = Paypal = 
 
 I am trying to install PayPal-PHP-SDK.  I did it on my local machine which was a huge mistake.  Well I am not sure but I am having a helluva time trying to get it installed on the server.  I think I should just delete the whole folder and pull from github.  The problem is that when I updated the packages on the server I forgot to commit the composer.lock file.  After installing the paypal php sdk on my local machine the branches were different and now there is a conflict and I am having a very hard time.  What should I do?
