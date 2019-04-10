@@ -1,5 +1,0 @@
-I need to make a careful job search for the sake of my well being.  I shouldn't wait until I am old to be healthy with my job.  Also I am finding it very difficult do to that now.  With I need to arrive at 830 and leave at 530 and take a metro with lots of people to an expensive apartment. I would like to work in cost rica.  
-https://www.glassdoor.com/job-listing/senior-software-developer-havas-health-you-JV_KO0,25_KE26,42.htm?jl=2700684201&ctt=1526480482594
-https://www.glassdoor.com/Job/costa-rica-php-jobs-SRCH_IL.0,10_IN57_KO11,14.htm
-
-Avas Health and You looks like a good company.  Like I said I need to find something better but this time I am going to take my time.  I am going to think not about the pay but the lifestyle as well.  I'm sure there is someone out there that is willing to to give me enough time and money.  Not just money.  
