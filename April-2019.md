@@ -1,0 +1,1 @@
+Well geoPlugin is not working.  When I edit a post I don't get a region or city.  I will need to look at alternatives for the geoLocation service.  Maybe https://www.php.net/manual/en/book.geoip.php
